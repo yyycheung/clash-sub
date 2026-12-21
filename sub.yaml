@@ -1,1 +1,3265 @@
-# placeholder, replaced by GitHub Actions
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: true
+dns:
+  enable: true
+  listen: 127.0.0.1:1053
+  ipv6: true
+  prefer-h3: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter-mode: blacklist
+  fake-ip-filter:
+  - localhost
+  - +.localhost
+  - +.lan
+  - +.local
+  - +.home.arpa
+  use-hosts: true
+  use-system-hosts: true
+  respect-rules: true
+  default-nameserver:
+  - https://223.5.5.5/dns-query#DIRECT
+  - https://223.6.6.6/dns-query#DIRECT
+  proxy-server-nameserver:
+  - https://223.5.5.5/dns-query#DIRECT
+  - https://223.6.6.6/dns-query#DIRECT
+  direct-nameserver:
+  - https://223.5.5.5/dns-query#DIRECT
+  - https://doh.pub/dns-query#DIRECT
+  direct-nameserver-follow-policy: false
+  nameserver-policy:
+    geosite:cn:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://doh.pub/dns-query#DIRECT
+  nameserver:
+  - https://1.1.1.1/dns-query
+  - https://1.0.0.1/dns-query
+proxies:
+- name: 🇮🇹 025  | ⬇️ 379KB/s
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 026  | ⬇️ 1MB/s
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 028  | ⬇️ 73KB/s
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 030  | ⬇️ 333KB/s
+  server: 202.50.253.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 036  | ⬇️ 3MB/s
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  skip-cert-verify: false
+  udp: true
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇮🇹 045  | ⬇️ 1KB/s
+  tls: false
+- type: ss
+  skip-cert-verify: false
+  udp: true
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇮🇹 054  | ⬇️ 3MB/s
+  tls: false
+- type: ss
+  skip-cert-verify: false
+  udp: true
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇮🇹 060  | ⬇️ 413KB/s
+  tls: false
+- name: 🇮🇹 066  | ⬇️ 1MB/s
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 067  | ⬇️ 2MB/s
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 👉第一步·先选前置（挑绿的节点）
+  type: direct
+- name: 👉第二步·再选落地（挑一个IP）
+  type: direct
+- name: US-静态01🇺🇸「阿什本」 31.204.4.103
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2753e1ae-zone-isp_proxy1-ip-31.204.4.103
+  password: f3chlrh358g2
+  dialer-proxy: 前置-机场
+- name: SK-静态02🇸🇰「布拉迪斯拉发」 166.0.228.75
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f050820a-zone-isp_proxy6-ip-166.0.228.75
+  password: u3cx0xmf0buj
+  dialer-proxy: 前置-机场
+- name: US-静态03🇺🇸「纽约」 158.46.221.64
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_b5141dec-zone-isp_proxy3-ip-158.46.221.64
+  password: c6armmi2ljgn
+  dialer-proxy: 前置-机场
+- name: US-静态04🇺🇸「紐約」 158.46.208.109
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_b5141dec-zone-isp_proxy3-ip-158.46.208.109
+  password: c6armmi2ljgn
+  dialer-proxy: 前置-机场
+- name: US-静态05🇺🇸「紐約」 178.171.84.90
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_b5141dec-zone-isp_proxy3-ip-178.171.84.90
+  password: c6armmi2ljgn
+  dialer-proxy: 前置-机场
+- name: US-静态06🇺🇸「紐約」 158.46.216.138
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_6a7a900f-zone-isp_proxy4-ip-158.46.216.138
+  password: gp34zyat7qb6
+  dialer-proxy: 前置-机场
+- name: US-静态07🇺🇸「阿什本」 31.204.5.99
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2bd1cb46-zone-isp_proxy1-ip-31.204.5.99
+  password: ovqy6ox2155r
+  dialer-proxy: 前置-机场
+- name: US-静态08🇺🇸「紐約」 31.204.17.159
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_6a7a900f-zone-isp_proxy4-ip-31.204.17.159
+  password: gp34zyat7qb6
+  dialer-proxy: 前置-机场
+- name: US-静态09🇺🇸「紐約」 178.171.35.250
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_b5141dec-zone-isp_proxy3-ip-178.171.35.250
+  password: c6armmi2ljgn
+  dialer-proxy: 前置-机场
+- name: BR-静态10🇧🇷「里约热内卢」 85.28.36.102
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2bd1cb46-zone-isp_proxy2-ip-85.28.36.102
+  password: hx3bf8theckm
+  dialer-proxy: 前置-机场
+- name: US-静态11🇺🇸「達拉斯」 72.56.178.226
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d242b80d-zone-us_ded_2-ip-72.56.178.226
+  password: 9z9t8qfwgx2m
+  dialer-proxy: 前置-机场
+- name: US-静态12🇺🇸「紐約」 158.46.222.228
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d242b80d-zone-us_ded_5-ip-158.46.222.228
+  password: w6xtslu3k6vh
+  dialer-proxy: 前置-机场
+- name: SG-静态13🇸🇬「新加坡」 96.126.152.198
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c570b3e5-zone-isp_proxy1-ip-96.126.152.198
+  password: 0ze683s1spvu
+  dialer-proxy: 前置-机场
+- name: NO-静态14🇳🇴「奥斯陆」 109.238.203.133
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c570b3e5-zone-isp_proxy1-ip-109.238.203.133
+  password: 0ze683s1spvu
+  dialer-proxy: 前置-机场
+- name: SG-静态15🇸🇬「新加坡」 31.204.27.15
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c570b3e5-zone-isp_proxy1-ip-31.204.27.15
+  password: 0ze683s1spvu
+  dialer-proxy: 前置-机场
+- name: SG-静态16🇸🇬「新加坡」 96.126.153.67
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c570b3e5-zone-isp_proxy1-ip-96.126.153.67
+  password: 0ze683s1spvu
+  dialer-proxy: 前置-机场
+- name: US-静态17🇺🇸「迈阿密」 178.171.9.72
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_bea31264-zone-isp_proxy2-ip-178.171.9.72
+  password: orhe4lvain4n
+  dialer-proxy: 前置-机场
+- name: US-静态18🇺🇸「紐約」 178.171.60.247
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_bea31264-zone-isp_proxy2-ip-178.171.60.247
+  password: orhe4lvain4n
+  dialer-proxy: 前置-机场
+- name: US-静态19🇺🇸「华盛顿特区」 193.223.103.105
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_bea31264-zone-isp_proxy2-ip-193.223.103.105
+  password: orhe4lvain4n
+  dialer-proxy: 前置-机场
+- name: US-静态20🇺🇸「紐約」 31.204.22.11
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-31.204.22.11
+  password: vq3kipkntxv7
+  dialer-proxy: 前置-机场
+- name: US-静态21🇺🇸「谢里登」 72.56.165.92
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-72.56.165.92
+  password: vq3kipkntxv7
+  dialer-proxy: 前置-机场
+- name: US-静态22🇺🇸「紐約」 178.171.85.82
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-178.171.85.82
+  password: vq3kipkntxv7
+  dialer-proxy: 前置-机场
+- name: US-静态23🇺🇸「洛杉矶」 185.89.104.118
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-185.89.104.118
+  password: vq3kipkntxv7
+  dialer-proxy: 前置-机场
+- name: US-静态24🇺🇸「迈阿密」 178.171.6.155
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-178.171.6.155
+  password: vq3kipkntxv7
+  dialer-proxy: 前置-机场
+- name: US-静态25🇺🇸「盐湖城」 92.112.16.117
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-92.112.16.117
+  password: vq3kipkntxv7
+  dialer-proxy: 前置-机场
+- name: US-静态26🇺🇸「紐約」 158.46.129.28
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-158.46.129.28
+  password: vq3kipkntxv7
+  dialer-proxy: 前置-机场
+- name: US-静态27🇺🇸「紐約」 158.46.212.215
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-158.46.212.215
+  password: vq3kipkntxv7
+  dialer-proxy: 前置-机场
+- name: US-静态28🇺🇸「Ashburn」 31.204.12.109
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-31.204.12.109
+  password: vq3kipkntxv7
+  dialer-proxy: 前置-机场
+- name: TW-静态29🇹🇼「台北市」 102.134.38.153
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0e345264-zone-isp_proxy1-ip-102.134.38.153
+  password: 3b2vradhz8fm
+  dialer-proxy: 前置-机场
+- name: TW-静态30🇹🇼「台北市」 102.134.36.159
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0e345264-zone-isp_proxy1-ip-102.134.36.159
+  password: 3b2vradhz8fm
+  dialer-proxy: 前置-机场
+- name: US-静态31🇺🇸「阿什本」 31.204.6.92
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2753e1ae-zone-isp_proxy2-ip-31.204.6.92
+  password: y3qy9teb62xb
+  dialer-proxy: 前置-机场
+- name: US-静态32🇺🇸「斯普林菲尔德」 161.77.62.18
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2753e1ae-zone-isp_proxy1-ip-161.77.62.18
+  password: f3chlrh358g2
+  dialer-proxy: 前置-机场
+- name: US-静态33🇺🇸「斯普林菲尔德」 161.77.139.43
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2753e1ae-zone-isp_proxy1-ip-161.77.139.43
+  password: f3chlrh358g2
+  dialer-proxy: 前置-机场
+- name: US-静态34🇺🇸「紐約」 31.204.18.224
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2753e1ae-zone-isp_proxy1-ip-31.204.18.224
+  password: f3chlrh358g2
+  dialer-proxy: 前置-机场
+- name: US-静态35🇺🇸「丹佛」 193.160.75.240
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2753e1ae-zone-isp_proxy1-ip-193.160.75.240
+  password: f3chlrh358g2
+  dialer-proxy: 前置-机场
+- name: US-静态36🇺🇸「達拉斯」 72.56.178.129
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2753e1ae-zone-isp_proxy1-ip-72.56.178.129
+  password: f3chlrh358g2
+  dialer-proxy: 前置-机场
+- name: US-静态37🇺🇸「丹佛」 91.108.223.18
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2753e1ae-zone-isp_proxy1-ip-91.108.223.18
+  password: f3chlrh358g2
+  dialer-proxy: 前置-机场
+- name: US-静态38🇺🇸「丹佛」 91.108.221.226
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2753e1ae-zone-isp_proxy1-ip-91.108.221.226
+  password: f3chlrh358g2
+  dialer-proxy: 前置-机场
+- name: US-静态39🇺🇸「迈阿密」 178.171.1.43
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2753e1ae-zone-isp_proxy1-ip-178.171.1.43
+  password: f3chlrh358g2
+  dialer-proxy: 前置-机场
+- name: US-静态40🇺🇸「迈阿密」 178.171.4.119
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2753e1ae-zone-isp_proxy1-ip-178.171.4.119
+  password: f3chlrh358g2
+  dialer-proxy: 前置-机场
+- name: US-静态41🇺🇸「紐約」 158.46.222.50
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2753e1ae-zone-isp_proxy1-ip-158.46.222.50
+  password: f3chlrh358g2
+  dialer-proxy: 前置-机场
+- name: US-静态42🇺🇸「丹佛」 91.108.222.149
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-91.108.222.149
+  password: wxm83mqupmpl
+  dialer-proxy: 前置-机场
+- name: US-静态43🇺🇸「洛杉矶」 185.97.1.79
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_72555e2c-zone-isp_proxy1-ip-185.97.1.79
+  password: jxheu7wm7uyi
+  dialer-proxy: 前置-机场
+- name: US-静态44🇺🇸「迈阿密」 91.108.207.19
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-91.108.207.19
+  password: vrplcn1125fs
+  dialer-proxy: 前置-机场
+- name: US-静态45🇺🇸「紐約」 158.46.213.191
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-158.46.213.191
+  password: vrplcn1125fs
+  dialer-proxy: 前置-机场
+- name: US-静态46🇺🇸「紐約」 158.46.209.79
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9851d538-zone-isp_proxy1-ip-158.46.209.79
+  password: n0ly2psz6ma1
+  dialer-proxy: 前置-机场
+- name: US-静态47🇺🇸「迈阿密」 178.171.8.192
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-178.171.8.192
+  password: vrplcn1125fs
+  dialer-proxy: 前置-机场
+- name: US-静态48🇺🇸「丹佛」 193.160.74.111
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-193.160.74.111
+  password: vrplcn1125fs
+  dialer-proxy: 前置-机场
+- name: US-静态49🇺🇸「紐約」 178.171.51.190
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-178.171.51.190
+  password: vrplcn1125fs
+  dialer-proxy: 前置-机场
+- name: US-静态50🇺🇸「洛杉矶」 185.89.104.215
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-185.89.104.215
+  password: vrplcn1125fs
+  dialer-proxy: 前置-机场
+- name: US-静态51🇺🇸「华盛顿特区」 176.100.136.77
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-176.100.136.77
+  password: vrplcn1125fs
+  dialer-proxy: 前置-机场
+- name: US-静态52🇺🇸「洛杉矶」 185.89.108.135
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-185.89.108.135
+  password: vrplcn1125fs
+  dialer-proxy: 前置-机场
+- name: US-静态53🇺🇸「紐約」 178.171.60.114
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-178.171.60.114
+  password: vrplcn1125fs
+  dialer-proxy: 前置-机场
+- name: US-静态54🇺🇸「迈阿密」 178.171.0.8
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-178.171.0.8
+  password: bpgraj9z921o
+  dialer-proxy: 前置-机场
+- name: US-静态55🇺🇸「盐湖城」 92.112.17.169
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-92.112.17.169
+  password: bpgraj9z921o
+  dialer-proxy: 前置-机场
+- name: US-静态56🇺🇸「紐約」 158.46.209.214
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-158.46.209.214
+  password: bpgraj9z921o
+  dialer-proxy: 前置-机场
+- name: US-静态57🇺🇸「华盛顿特区」 158.46.198.73
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-158.46.198.73
+  password: bpgraj9z921o
+  dialer-proxy: 前置-机场
+- name: US-静态58🇺🇸「迈阿密」 178.171.12.48
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-178.171.12.48
+  password: bpgraj9z921o
+  dialer-proxy: 前置-机场
+- name: US-静态59🇺🇸「洛杉矶」 185.89.105.66
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-185.89.105.66
+  password: bpgraj9z921o
+  dialer-proxy: 前置-机场
+- name: US-静态60🇺🇸「紐約」 158.46.128.153
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c4f137eb-zone-isp_proxy1-ip-158.46.128.153
+  password: 6q67pd3ttaqp
+  dialer-proxy: 前置-机场
+- name: AU-静态61🇦🇺「Mascot」 205.186.100.47
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d9d41aea-zone-isp_proxy3-ip-205.186.100.47
+  password: q2db72einvs4
+  dialer-proxy: 前置-机场
+- name: AU-静态62🇦🇺「Mascot」 144.225.41.162
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d9d41aea-zone-isp_proxy3-ip-144.225.41.162
+  password: q2db72einvs4
+  dialer-proxy: 前置-机场
+- name: US-静态63🇺🇸「Ashburn」 31.204.12.148
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_8ac929c0-zone-isp_proxy1-ip-31.204.12.148
+  password: btydisbq7eeq
+  dialer-proxy: 前置-机场
+- name: US-静态64🇺🇸「紐約」 158.46.216.253
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_8ac929c0-zone-isp_proxy1-ip-158.46.216.253
+  password: btydisbq7eeq
+  dialer-proxy: 前置-机场
+- name: US-静态65🇺🇸「华盛顿特区」 158.46.196.55
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_8ac929c0-zone-isp_proxy1-ip-158.46.196.55
+  password: btydisbq7eeq
+  dialer-proxy: 前置-机场
+- name: US-静态66🇺🇸「紐約」 178.171.48.145
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_8ac929c0-zone-isp_proxy1-ip-178.171.48.145
+  password: btydisbq7eeq
+  dialer-proxy: 前置-机场
+- name: US-静态67🇺🇸「斯普林菲尔德」 161.77.160.103
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_8ac929c0-zone-isp_proxy1-ip-161.77.160.103
+  password: btydisbq7eeq
+  dialer-proxy: 前置-机场
+- name: US-静态68🇺🇸「丹佛」 213.109.188.183
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_8ac929c0-zone-isp_proxy1-ip-213.109.188.183
+  password: btydisbq7eeq
+  dialer-proxy: 前置-机场
+- name: US-静态69🇺🇸「华盛顿特区」 176.100.141.101
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_8ac929c0-zone-isp_proxy1-ip-176.100.141.101
+  password: btydisbq7eeq
+  dialer-proxy: 前置-机场
+- name: US-静态70🇺🇸「紐約」 31.204.23.66
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.23.66
+  password: wxm83mqupmpl
+  dialer-proxy: 前置-机场
+- name: US-静态71🇺🇸「紐約」 158.46.221.235
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-158.46.221.235
+  password: wxm83mqupmpl
+  dialer-proxy: 前置-机场
+- name: US-静态72🇺🇸「紐約」 31.204.21.146
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.21.146
+  password: wxm83mqupmpl
+  dialer-proxy: 前置-机场
+- name: US-静态73🇺🇸「紐約」 31.204.18.162
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.18.162
+  password: wxm83mqupmpl
+  dialer-proxy: 前置-机场
+- name: US-静态74🇺🇸「紐約」 31.204.16.90
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.16.90
+  password: wxm83mqupmpl
+  dialer-proxy: 前置-机场
+- name: US-静态75🇺🇸「達拉斯」 72.56.164.160
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-72.56.164.160
+  password: wxm83mqupmpl
+  dialer-proxy: 前置-机场
+- name: US-静态76🇺🇸「紐約」 31.204.22.22
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.22.22
+  password: wxm83mqupmpl
+  dialer-proxy: 前置-机场
+- name: US-静态77🇺🇸「斯普林菲尔德」 161.77.237.58
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-161.77.237.58
+  password: wxm83mqupmpl
+  dialer-proxy: 前置-机场
+- name: US-静态78🇺🇸「斯普林菲尔德」 161.77.139.101
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-161.77.139.101
+  password: 7nps29zz4w79
+  dialer-proxy: 前置-机场
+- name: US-静态79🇺🇸「紐約」 31.105.239.41
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_a319e419-zone-isp_proxy1-ip-31.105.239.41
+  password: 8zv688ys9egx
+  dialer-proxy: 前置-机场
+- name: US-静态80🇺🇸「紐約」 75.153.121.214
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_8ac929c0-zone-isp_proxy1-ip-75.153.121.214
+  password: btydisbq7eeq
+  dialer-proxy: 前置-机场
+- name: US-静态81🇺🇸「洛杉矶」 185.97.0.166
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-185.97.0.166
+  password: bpgraj9z921o
+  dialer-proxy: 前置-机场
+- name: US-静态82🇺🇸「阿什本」 31.204.7.208
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-31.204.7.208
+  password: bpgraj9z921o
+  dialer-proxy: 前置-机场
+- name: US-静态83🇺🇸「紐約」 31.204.21.58
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-31.204.21.58
+  password: bpgraj9z921o
+  dialer-proxy: 前置-机场
+- name: US-静态84🇺🇸「迈阿密」 178.171.0.235
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2e43c127-zone-isp_proxy1-ip-178.171.0.235
+  password: fbx73bt1e7mv
+  dialer-proxy: 前置-机场
+- name: US-静态85🇺🇸「迈阿密」 91.108.219.230
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2e43c127-zone-isp_proxy1-ip-91.108.219.230
+  password: fbx73bt1e7mv
+  dialer-proxy: 前置-机场
+- name: US-静态86🇺🇸「迈阿密」 91.108.207.118
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2e43c127-zone-isp_proxy1-ip-91.108.207.118
+  password: fbx73bt1e7mv
+  dialer-proxy: 前置-机场
+- name: US-静态87🇺🇸「盐湖城」 95.135.29.145
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2e43c127-zone-isp_proxy1-ip-95.135.29.145
+  password: fbx73bt1e7mv
+  dialer-proxy: 前置-机场
+- name: US-静态88🇺🇸「斯普林菲尔德」 161.77.121.192
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2e43c127-zone-isp_proxy1-ip-161.77.121.192
+  password: fbx73bt1e7mv
+  dialer-proxy: 前置-机场
+- name: US-静态89🇺🇸「紐約」 31.204.20.161
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1334c3fc-zone-isp_proxy1-ip-31.204.20.161
+  password: xevvyfokhp9c
+  dialer-proxy: 前置-机场
+- name: US-静态90🇺🇸「迈阿密」 178.171.15.39
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1334c3fc-zone-isp_proxy1-ip-178.171.15.39
+  password: xevvyfokhp9c
+  dialer-proxy: 前置-机场
+- name: US-静态91🇺🇸「迈阿密」 178.171.8.15
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1334c3fc-zone-isp_proxy1-ip-178.171.8.15
+  password: xevvyfokhp9c
+  dialer-proxy: 前置-机场
+- name: US-静态92🇺🇸「盐湖城」 92.112.19.185
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1334c3fc-zone-isp_proxy1-ip-92.112.19.185
+  password: xevvyfokhp9c
+  dialer-proxy: 前置-机场
+- name: US-静态93🇺🇸「迈阿密」 91.108.218.245
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1334c3fc-zone-isp_proxy1-ip-91.108.218.245
+  password: xevvyfokhp9c
+  dialer-proxy: 前置-机场
+- name: US-静态94🇺🇸「紐約」 158.46.131.99
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-158.46.131.99
+  password: pxcq0elxyl75
+  dialer-proxy: 前置-机场
+- name: US-静态95🇺🇸「紐約」 178.171.48.94
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-178.171.48.94
+  password: pxcq0elxyl75
+  dialer-proxy: 前置-机场
+- name: US-静态96🇺🇸「Newark」 45.133.136.32
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-45.133.136.32
+  password: pxcq0elxyl75
+  dialer-proxy: 前置-机场
+- name: US-静态97🇺🇸「迈阿密」 178.171.7.219
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-178.171.7.219
+  password: pxcq0elxyl75
+  dialer-proxy: 前置-机场
+- name: US-静态98🇺🇸「紐約」 178.171.61.129
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-178.171.61.129
+  password: pxcq0elxyl75
+  dialer-proxy: 前置-机场
+- name: US-静态99🇺🇸「丹佛」 91.108.222.72
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-91.108.222.72
+  password: pxcq0elxyl75
+  dialer-proxy: 前置-机场
+- name: US-静态100🇺🇸「斯普林菲尔德」 161.77.43.65
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-161.77.43.65
+  password: pxcq0elxyl75
+  dialer-proxy: 前置-机场
+- name: US-静态101🇺🇸「丹佛」 176.100.135.60
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-176.100.135.60
+  password: mrlo2mp61vrn
+  dialer-proxy: 前置-机场
+- name: US-静态102🇺🇸「丹佛」 91.108.223.139
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-91.108.223.139
+  password: mrlo2mp61vrn
+  dialer-proxy: 前置-机场
+- name: US-静态103🇺🇸「紐約」 158.46.131.92
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-158.46.131.92
+  password: mrlo2mp61vrn
+  dialer-proxy: 前置-机场
+- name: US-静态104🇺🇸「迈阿密」 178.171.8.214
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-178.171.8.214
+  password: mrlo2mp61vrn
+  dialer-proxy: 前置-机场
+- name: US-静态105🇺🇸「紐約」 178.171.35.221
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-178.171.35.221
+  password: mrlo2mp61vrn
+  dialer-proxy: 前置-机场
+- name: US-静态106🇺🇸「紐約」 178.171.34.72
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-178.171.34.72
+  password: mrlo2mp61vrn
+  dialer-proxy: 前置-机场
+- name: US-静态107🇺🇸「紐約」 31.204.16.249
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-31.204.16.249
+  password: mrlo2mp61vrn
+  dialer-proxy: 前置-机场
+- name: US-静态108🇺🇸「洛杉矶」 185.97.0.246
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-185.97.0.246
+  password: mrlo2mp61vrn
+  dialer-proxy: 前置-机场
+- name: US-静态109🇺🇸「华盛顿特区」 158.46.198.81
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-158.46.198.81
+  password: mrlo2mp61vrn
+  dialer-proxy: 前置-机场
+- name: US-静态110🇺🇸「盐湖城」 92.112.19.77
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-92.112.19.77
+  password: 9p27ahf20ga4
+  dialer-proxy: 前置-机场
+- name: US-静态111🇺🇸「斯普林菲尔德」 161.77.122.226
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-161.77.122.226
+  password: mrlo2mp61vrn
+  dialer-proxy: 前置-机场
+- name: US-静态112🇺🇸「斯普林菲尔德」 161.77.122.186
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_bea31264-zone-isp_proxy2-ip-161.77.122.186
+  password: orhe4lvain4n
+  dialer-proxy: 前置-机场
+- name: GR-静态113🇬🇷「科林斯」 46.20.96.71
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_a4759c99-zone-isp_proxy2-ip-46.20.96.71
+  password: cdztz04dufg7
+  dialer-proxy: 前置-机场
+- name: US-静态114🇺🇸「盐湖城」 46.203.89.69
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_a4759c99-zone-isp_proxy2-ip-46.203.89.69
+  password: cdztz04dufg7
+  dialer-proxy: 前置-机场
+- name: US-静态115🇺🇸「紐約」 158.46.130.136
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-158.46.130.136
+  password: lloe5qsu194c
+  dialer-proxy: 前置-机场
+- name: US-静态116🇺🇸「紐約」 158.46.221.175
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-158.46.221.175
+  password: lloe5qsu194c
+  dialer-proxy: 前置-机场
+- name: US-静态117🇺🇸「丹佛」 176.100.135.212
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-176.100.135.212
+  password: lloe5qsu194c
+  dialer-proxy: 前置-机场
+- name: US-静态118🇺🇸「紐約」 158.46.131.28
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-158.46.131.28
+  password: lloe5qsu194c
+  dialer-proxy: 前置-机场
+- name: US-静态119🇺🇸「洛杉矶」 185.97.3.214
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-185.97.3.214
+  password: lloe5qsu194c
+  dialer-proxy: 前置-机场
+- name: US-静态120🇺🇸「紐約」 158.46.219.123
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-158.46.219.123
+  password: lloe5qsu194c
+  dialer-proxy: 前置-机场
+- name: US-静态121🇺🇸「迈阿密」 91.108.216.151
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-91.108.216.151
+  password: lloe5qsu194c
+  dialer-proxy: 前置-机场
+- name: US-静态122🇺🇸「迈阿密」 176.100.138.229
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-176.100.138.229
+  password: lloe5qsu194c
+  dialer-proxy: 前置-机场
+- name: US-静态123🇺🇸「紐約」 158.46.209.2
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-158.46.209.2
+  password: lloe5qsu194c
+  dialer-proxy: 前置-机场
+- name: US-静态124🇺🇸「盐湖城」 92.112.88.166
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-92.112.88.166
+  password: lloe5qsu194c
+  dialer-proxy: 前置-机场
+- name: US-静态125🇺🇸「Ashburn」 31.204.10.157
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7e12b5a5-zone-isp_proxy1-ip-31.204.10.157
+  password: h3cybj4602ww
+  dialer-proxy: 前置-机场
+- name: US-静态126🇺🇸「阿什本」 31.204.5.86
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7e12b5a5-zone-isp_proxy1-ip-31.204.5.86
+  password: h3cybj4602ww
+  dialer-proxy: 前置-机场
+- name: US-静态127🇺🇸「紐約」 31.204.24.84
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7e12b5a5-zone-isp_proxy1-ip-31.204.24.84
+  password: h3cybj4602ww
+  dialer-proxy: 前置-机场
+- name: US-静态128🇺🇸「紐約」 31.204.16.64
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7e12b5a5-zone-isp_proxy1-ip-31.204.16.64
+  password: h3cybj4602ww
+  dialer-proxy: 前置-机场
+- name: US-静态129🇺🇸「迈阿密」 91.108.204.214
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7e12b5a5-zone-isp_proxy1-ip-91.108.204.214
+  password: h3cybj4602ww
+  dialer-proxy: 前置-机场
+- name: US-静态130🇺🇸「洛杉矶」 185.97.0.212
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7e12b5a5-zone-isp_proxy1-ip-185.97.0.212
+  password: h3cybj4602ww
+  dialer-proxy: 前置-机场
+- name: US-静态131🇺🇸「洛杉矶」 185.89.107.206
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7e12b5a5-zone-isp_proxy1-ip-185.89.107.206
+  password: h3cybj4602ww
+  dialer-proxy: 前置-机场
+- name: US-静态132🇺🇸「斯普林菲尔德」 161.77.185.188
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7e12b5a5-zone-isp_proxy1-ip-161.77.185.188
+  password: h3cybj4602ww
+  dialer-proxy: 前置-机场
+- name: US-静态133🇺🇸「迈阿密」 178.171.4.212
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7e12b5a5-zone-isp_proxy1-ip-178.171.4.212
+  password: h3cybj4602ww
+  dialer-proxy: 前置-机场
+- name: US-静态134🇺🇸「紐約」 109.203.191.82
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7e12b5a5-zone-isp_proxy1-ip-109.203.191.82
+  password: h3cybj4602ww
+  dialer-proxy: 前置-机场
+- name: US-静态135🇺🇸「洛杉矶」 185.89.108.73
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7e12b5a5-zone-isp_proxy1-ip-185.89.108.73
+  password: h3cybj4602ww
+  dialer-proxy: 前置-机场
+- name: US-静态136🇺🇸「盐湖城」 95.135.29.225
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-95.135.29.225
+  password: z7mlwwwy0c7u
+  dialer-proxy: 前置-机场
+- name: US-静态137🇺🇸「盐湖城」 92.112.13.194
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-92.112.13.194
+  password: z7mlwwwy0c7u
+  dialer-proxy: 前置-机场
+- name: US-静态138🇺🇸「紐約」 178.171.85.66
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-178.171.85.66
+  password: z7mlwwwy0c7u
+  dialer-proxy: 前置-机场
+- name: US-静态139🇺🇸「华盛顿特区」 158.46.196.236
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-158.46.196.236
+  password: z7mlwwwy0c7u
+  dialer-proxy: 前置-机场
+- name: US-静态140🇺🇸「迈阿密」 178.171.0.137
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-178.171.0.137
+  password: z7mlwwwy0c7u
+  dialer-proxy: 前置-机场
+- name: US-静态141🇺🇸「紐約」 158.46.216.71
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-158.46.216.71
+  password: z7mlwwwy0c7u
+  dialer-proxy: 前置-机场
+- name: US-静态142🇺🇸「洛杉矶」 185.89.104.230
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-185.89.104.230
+  password: z7mlwwwy0c7u
+  dialer-proxy: 前置-机场
+- name: US-静态143🇺🇸「迈阿密」 213.109.190.253
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_91929227-zone-isp_proxy1-ip-213.109.190.253
+  password: y1b477173dui
+  dialer-proxy: 前置-机场
+- name: US-静态144🇺🇸「紐約」 31.105.233.218
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_91929227-zone-isp_proxy1-ip-31.105.233.218
+  password: y1b477173dui
+  dialer-proxy: 前置-机场
+- name: US-静态145🇺🇸「紐約」 178.171.35.144
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_91929227-zone-isp_proxy1-ip-178.171.35.144
+  password: y1b477173dui
+  dialer-proxy: 前置-机场
+- name: US-静态146🇺🇸「紐約」 31.204.19.171
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-31.204.19.171
+  password: 7nps29zz4w79
+  dialer-proxy: 前置-机场
+- name: US-静态147🇺🇸「阿什本」 31.204.4.52
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-31.204.4.52
+  password: 7nps29zz4w79
+  dialer-proxy: 前置-机场
+- name: US-静态148🇺🇸「迈阿密」 91.108.217.150
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-91.108.217.150
+  password: 7nps29zz4w79
+  dialer-proxy: 前置-机场
+- name: US-静态149🇺🇸「迈阿密」 178.171.7.57
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-178.171.7.57
+  password: 7nps29zz4w79
+  dialer-proxy: 前置-机场
+- name: US-静态150🇺🇸「丹佛」 91.108.220.134
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-91.108.220.134
+  password: 7nps29zz4w79
+  dialer-proxy: 前置-机场
+- name: US-静态151🇺🇸「紐約」 158.46.214.234
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-158.46.214.234
+  password: 7nps29zz4w79
+  dialer-proxy: 前置-机场
+- name: US-静态152🇺🇸「华盛顿特区」 158.46.197.241
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2001fd84-zone-isp_proxy1-ip-158.46.197.241
+  password: zy2hmqcbqn3e
+  dialer-proxy: 前置-机场
+- name: US-静态153🇺🇸「华盛顿特区」 158.46.196.41
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c96f29a1-zone-isp_proxy1-ip-158.46.196.41
+  password: vxf5u1plfa5g
+  dialer-proxy: 前置-机场
+- name: US-静态154🇺🇸「迈阿密」 176.100.138.42
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-176.100.138.42
+  password: d0rfia3gczd6
+  dialer-proxy: 前置-机场
+- name: US-静态155🇺🇸「紐約」 178.171.124.173
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-178.171.124.173
+  password: d0rfia3gczd6
+  dialer-proxy: 前置-机场
+- name: US-静态156🇺🇸「紐約」 31.204.24.124
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-31.204.24.124
+  password: d0rfia3gczd6
+  dialer-proxy: 前置-机场
+- name: US-静态157🇺🇸「洛杉矶」 185.97.2.127
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-185.97.2.127
+  password: d0rfia3gczd6
+  dialer-proxy: 前置-机场
+- name: US-静态158🇺🇸「紐約」 158.46.217.42
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-158.46.217.42
+  password: d0rfia3gczd6
+  dialer-proxy: 前置-机场
+- name: US-静态159🇺🇸「紐約」 158.46.209.96
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-158.46.209.96
+  password: d0rfia3gczd6
+  dialer-proxy: 前置-机场
+- name: US-静态160🇺🇸「紐約」 31.204.22.113
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-31.204.22.113
+  password: d0rfia3gczd6
+  dialer-proxy: 前置-机场
+- name: US-静态161🇺🇸「丹佛」 91.108.222.252
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-91.108.222.252
+  password: d0rfia3gczd6
+  dialer-proxy: 前置-机场
+- name: US-静态162🇺🇸「梅薩」 168.158.163.92
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2001fd84-zone-isp_proxy1-ip-168.158.163.92
+  password: zy2hmqcbqn3e
+  dialer-proxy: 前置-机场
+- name: US-静态163🇺🇸「達拉斯」 31.98.220.203
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2001fd84-zone-isp_proxy1-ip-31.98.220.203
+  password: zy2hmqcbqn3e
+  dialer-proxy: 前置-机场
+- name: US-静态164🇺🇸「斯普林菲尔德」 161.77.122.189
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2001fd84-zone-isp_proxy1-ip-161.77.122.189
+  password: zy2hmqcbqn3e
+  dialer-proxy: 前置-机场
+- name: US-静态165🇺🇸「梅薩」 168.158.111.146
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-168.158.111.146
+  password: 7nps29zz4w79
+  dialer-proxy: 前置-机场
+- name: US-静态166🇺🇸「梅薩」 168.158.25.62
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-168.158.25.62
+  password: z7mlwwwy0c7u
+  dialer-proxy: 前置-机场
+- name: US-静态167🇺🇸「紐約」 31.105.136.25
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-31.105.136.25
+  password: 7nps29zz4w79
+  dialer-proxy: 前置-机场
+- name: US-静态168🇺🇸「紐約」 31.105.156.247
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-31.105.156.247
+  password: 7nps29zz4w79
+  dialer-proxy: 前置-机场
+- name: US-静态169🇺🇸「紐約」 31.105.186.198
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-31.105.186.198
+  password: z7mlwwwy0c7u
+  dialer-proxy: 前置-机场
+- name: US-静态170🇺🇸「梅薩」 168.158.95.226
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-168.158.95.226
+  password: z7mlwwwy0c7u
+  dialer-proxy: 前置-机场
+- name: US-静态171🇺🇸「斯普林菲尔德」 161.77.162.166
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2285d03b-zone-isp_proxy1-ip-161.77.162.166
+  password: 467ze9ytmwif
+  dialer-proxy: 前置-机场
+- name: US-静态172🇺🇸「盐湖城」 95.135.35.44
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2285d03b-zone-isp_proxy1-ip-95.135.35.44
+  password: 467ze9ytmwif
+  dialer-proxy: 前置-机场
+- name: US-静态173🇺🇸「紐約」 31.204.22.91
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2285d03b-zone-isp_proxy1-ip-31.204.22.91
+  password: 467ze9ytmwif
+  dialer-proxy: 前置-机场
+- name: US-静态174🇺🇸「洛杉矶」 185.81.185.200
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2285d03b-zone-isp_proxy1-ip-185.81.185.200
+  password: 467ze9ytmwif
+  dialer-proxy: 前置-机场
+- name: US-静态175🇺🇸「紐約」 178.171.126.13
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2285d03b-zone-isp_proxy1-ip-178.171.126.13
+  password: 467ze9ytmwif
+  dialer-proxy: 前置-机场
+- name: US-静态176🇺🇸「迈阿密」 178.171.7.163
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2285d03b-zone-isp_proxy1-ip-178.171.7.163
+  password: 467ze9ytmwif
+  dialer-proxy: 前置-机场
+- name: US-静态177🇺🇸「紐約」 178.171.50.242
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2285d03b-zone-isp_proxy1-ip-178.171.50.242
+  password: 467ze9ytmwif
+  dialer-proxy: 前置-机场
+- name: US-静态178🇺🇸「斯普林菲尔德」 161.77.185.252
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-161.77.185.252
+  password: r8rv5cfp013l
+  dialer-proxy: 前置-机场
+- name: US-静态179🇺🇸「华盛顿特区」 176.100.137.119
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-176.100.137.119
+  password: r8rv5cfp013l
+  dialer-proxy: 前置-机场
+- name: US-静态180🇺🇸「紐約」 178.171.61.26
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-178.171.61.26
+  password: r8rv5cfp013l
+  dialer-proxy: 前置-机场
+- name: US-静态181🇺🇸「紐約」 178.171.85.71
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-178.171.85.71
+  password: r8rv5cfp013l
+  dialer-proxy: 前置-机场
+- name: US-静态182🇺🇸「洛杉矶」 185.89.108.44
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-185.89.108.44
+  password: r8rv5cfp013l
+  dialer-proxy: 前置-机场
+- name: US-静态183🇺🇸「紐約」 178.171.48.4
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-178.171.48.4
+  password: r8rv5cfp013l
+  dialer-proxy: 前置-机场
+- name: US-静态184🇺🇸「紐約」 75.153.65.22
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_4893822c-zone-isp_proxy2-ip-75.153.65.22
+  password: g6cogzcuwf8c
+  dialer-proxy: 前置-机场
+- name: US-静态185🇺🇸「迈阿密」 91.108.206.104
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_4893822c-zone-isp_proxy2-ip-91.108.206.104
+  password: g6cogzcuwf8c
+  dialer-proxy: 前置-机场
+- name: US-静态186🇺🇸「Ashburn」 31.204.15.204
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_72555e2c-zone-isp_proxy1-ip-31.204.15.204
+  password: jxheu7wm7uyi
+  dialer-proxy: 前置-机场
+- name: US-静态187🇺🇸「洛杉矶」 158.46.201.218
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_72555e2c-zone-isp_proxy1-ip-158.46.201.218
+  password: jxheu7wm7uyi
+  dialer-proxy: 前置-机场
+- name: US-静态188🇺🇸「梅薩」 168.158.229.88
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_72555e2c-zone-isp_proxy1-ip-168.158.229.88
+  password: jxheu7wm7uyi
+  dialer-proxy: 前置-机场
+- name: US-静态189🇺🇸「達拉斯」 213.109.191.255
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_72555e2c-zone-isp_proxy1-ip-213.109.191.255
+  password: jxheu7wm7uyi
+  dialer-proxy: 前置-机场
+- name: US-静态190🇺🇸「斯普林菲尔德」 161.77.237.16
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_72555e2c-zone-isp_proxy1-ip-161.77.237.16
+  password: jxheu7wm7uyi
+  dialer-proxy: 前置-机场
+- name: US-静态191🇺🇸「梅薩」 168.158.38.145
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_94473ed3-zone-isp_proxy1-ip-168.158.38.145
+  password: s0db5jqmtge0
+  dialer-proxy: 前置-机场
+- name: US-静态192🇺🇸「紐約」 158.46.129.93
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_94473ed3-zone-isp_proxy1-ip-158.46.129.93
+  password: s0db5jqmtge0
+  dialer-proxy: 前置-机场
+- name: US-静态193🇺🇸「梅薩」 168.158.192.38
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_94473ed3-zone-isp_proxy1-ip-168.158.192.38
+  password: s0db5jqmtge0
+  dialer-proxy: 前置-机场
+- name: US-静态194🇺🇸「紐約」 158.46.220.243
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_94473ed3-zone-isp_proxy1-ip-158.46.220.243
+  password: s0db5jqmtge0
+  dialer-proxy: 前置-机场
+- name: US-静态195🇺🇸「紐約」 178.171.49.208
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_94473ed3-zone-isp_proxy1-ip-178.171.49.208
+  password: s0db5jqmtge0
+  dialer-proxy: 前置-机场
+- name: US-静态196🇺🇸「华盛顿特区」 176.100.139.152
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_13d646af-zone-isp_proxy1-ip-176.100.139.152
+  password: 8h8yiwjh7k1k
+  dialer-proxy: 前置-机场
+- name: US-静态197🇺🇸「紐約」 178.171.127.245
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_13d646af-zone-isp_proxy1-ip-178.171.127.245
+  password: 8h8yiwjh7k1k
+  dialer-proxy: 前置-机场
+- name: US-静态198🇺🇸「丹佛」 91.108.220.3
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_13d646af-zone-isp_proxy1-ip-91.108.220.3
+  password: 8h8yiwjh7k1k
+  dialer-proxy: 前置-机场
+- name: US-静态199🇺🇸「盐湖城」 92.112.13.127
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_13d646af-zone-isp_proxy1-ip-92.112.13.127
+  password: 8h8yiwjh7k1k
+  dialer-proxy: 前置-机场
+- name: US-静态200🇺🇸「华盛顿特区」 158.46.198.111
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-158.46.198.111
+  password: 9p27ahf20ga4
+  dialer-proxy: 前置-机场
+- name: US-静态201🇺🇸「紐約」 31.204.24.222
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-31.204.24.222
+  password: 9p27ahf20ga4
+  dialer-proxy: 前置-机场
+- name: US-静态202🇺🇸「洛杉矶」 185.97.0.43
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-185.97.0.43
+  password: 9p27ahf20ga4
+  dialer-proxy: 前置-机场
+- name: US-静态203🇺🇸「紐約」 178.171.49.217
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-178.171.49.217
+  password: 9p27ahf20ga4
+  dialer-proxy: 前置-机场
+- name: US-静态204🇺🇸「紐約」 75.153.73.81
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-75.153.73.81
+  password: 9p27ahf20ga4
+  dialer-proxy: 前置-机场
+- name: US-静态205🇺🇸「迈阿密」 91.108.219.82
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1ac8c45e-zone-isp_proxy1-ip-91.108.219.82
+  password: t6vyp9xjhdw4
+  dialer-proxy: 前置-机场
+- name: US-静态206🇺🇸「盐湖城」 92.112.78.236
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1ac8c45e-zone-isp_proxy1-ip-92.112.78.236
+  password: t6vyp9xjhdw4
+  dialer-proxy: 前置-机场
+- name: US-静态207🇺🇸「丹佛」 91.108.223.75
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1ac8c45e-zone-isp_proxy1-ip-91.108.223.75
+  password: t6vyp9xjhdw4
+  dialer-proxy: 前置-机场
+- name: US-静态208🇺🇸「紐約」 178.171.124.37
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1ac8c45e-zone-isp_proxy1-ip-178.171.124.37
+  password: t6vyp9xjhdw4
+  dialer-proxy: 前置-机场
+- name: US-静态209🇺🇸「盐湖城」 92.112.17.203
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1ac8c45e-zone-isp_proxy1-ip-92.112.17.203
+  password: t6vyp9xjhdw4
+  dialer-proxy: 前置-机场
+- name: US-静态210🇺🇸「梅薩」 168.158.245.137
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_94473ed3-zone-isp_proxy1-ip-168.158.245.137
+  password: s0db5jqmtge0
+  dialer-proxy: 前置-机场
+- name: US-静态211🇺🇸「梅薩」 168.158.137.103
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_94473ed3-zone-isp_proxy1-ip-168.158.137.103
+  password: s0db5jqmtge0
+  dialer-proxy: 前置-机场
+- name: US-静态212🇺🇸「紐約」 178.171.49.16
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-178.171.49.16
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态213🇺🇸「梅萨」 168.158.207.6
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2001fd84-zone-isp_proxy1-ip-168.158.207.6
+  password: zy2hmqcbqn3e
+  dialer-proxy: 前置-机场
+- name: US-静态214🇺🇸「纽约市」 31.105.180.68
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_151cd310-zone-isp_proxy1-ip-31.105.180.68
+  password: vao32zc16ysw
+  dialer-proxy: 前置-机场
+- name: DK-静态215🇩🇰「哥本哈根」 178.171.55.82
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_67fe4161-zone-isp_proxy2-ip-178.171.55.82
+  password: 1h3l5tcvsmoz
+  dialer-proxy: 前置-机场
+- name: LV-静态216🇱🇻「里加」 176.106.101.21
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2c33f19d-zone-isp_proxy1-ip-176.106.101.21
+  password: 5qyn5c6o5waj
+  dialer-proxy: 前置-机场
+- name: NO-静态217🇳🇴「奥斯陆」 212.102.156.165
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2c33f19d-zone-isp_proxy1-ip-212.102.156.165
+  password: 5qyn5c6o5waj
+  dialer-proxy: 前置-机场
+- name: CL-静态218🇨🇱「圣地亚哥」 178.171.36.115
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_67fe4161-zone-isp_proxy2-ip-178.171.36.115
+  password: 1h3l5tcvsmoz
+  dialer-proxy: 前置-机场
+- name: US-静态219🇺🇸「纽约市」 158.46.214.182
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_798982fb-zone-isp_proxy1-ip-158.46.214.182
+  password: 17rv2wmf17q7
+  dialer-proxy: 前置-机场
+- name: US-静态220🇺🇸「丹佛」 193.160.75.189
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_798982fb-zone-isp_proxy1-ip-193.160.75.189
+  password: 17rv2wmf17q7
+  dialer-proxy: 前置-机场
+- name: US-静态221🇺🇸「纽约市」 178.171.125.85
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_798982fb-zone-isp_proxy1-ip-178.171.125.85
+  password: 17rv2wmf17q7
+  dialer-proxy: 前置-机场
+- name: US-静态222🇺🇸「纽约市」 31.204.23.174
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_798982fb-zone-isp_proxy1-ip-31.204.23.174
+  password: 17rv2wmf17q7
+  dialer-proxy: 前置-机场
+- name: US-静态223🇺🇸「多拉」 91.108.205.148
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_798982fb-zone-isp_proxy1-ip-91.108.205.148
+  password: 17rv2wmf17q7
+  dialer-proxy: 前置-机场
+- name: US-静态224🇺🇸「盐湖城」 46.202.48.27
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_798982fb-zone-isp_proxy1-ip-46.202.48.27
+  password: 17rv2wmf17q7
+  dialer-proxy: 前置-机场
+- name: US-静态225🇺🇸「多拉」 91.108.217.64
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c96f29a1-zone-isp_proxy1-ip-91.108.217.64
+  password: vxf5u1plfa5g
+  dialer-proxy: 前置-机场
+- name: US-静态226🇺🇸「洛杉矶」 185.89.105.28
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c96f29a1-zone-isp_proxy1-ip-185.89.105.28
+  password: vxf5u1plfa5g
+  dialer-proxy: 前置-机场
+- name: US-静态227🇺🇸「纽约市」 158.46.130.76
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c96f29a1-zone-isp_proxy1-ip-158.46.130.76
+  password: vxf5u1plfa5g
+  dialer-proxy: 前置-机场
+- name: US-静态228🇺🇸「纽约市」 158.46.218.172
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c96f29a1-zone-isp_proxy1-ip-158.46.218.172
+  password: vxf5u1plfa5g
+  dialer-proxy: 前置-机场
+- name: US-静态229🇺🇸「纽约市」 158.46.219.172
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c96f29a1-zone-isp_proxy1-ip-158.46.219.172
+  password: vxf5u1plfa5g
+  dialer-proxy: 前置-机场
+- name: US-静态230🇺🇸「阿什本」 31.204.6.230
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9aaaca6d-zone-isp_proxy1-ip-31.204.6.230
+  password: 592keqp0l5o2
+  dialer-proxy: 前置-机场
+- name: US-静态231🇺🇸「达拉斯」 176.100.138.150
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9aaaca6d-zone-isp_proxy1-ip-176.100.138.150
+  password: 592keqp0l5o2
+  dialer-proxy: 前置-机场
+- name: US-静态232🇺🇸「多拉」 91.108.219.101
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9aaaca6d-zone-isp_proxy1-ip-91.108.219.101
+  password: 592keqp0l5o2
+  dialer-proxy: 前置-机场
+- name: US-静态233🇺🇸「华盛顿特区」 193.223.103.222
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9aaaca6d-zone-isp_proxy1-ip-193.223.103.222
+  password: 592keqp0l5o2
+  dialer-proxy: 前置-机场
+- name: US-静态234🇺🇸「洛杉矶」 185.97.3.65
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9aaaca6d-zone-isp_proxy1-ip-185.97.3.65
+  password: 592keqp0l5o2
+  dialer-proxy: 前置-机场
+- name: US-静态235🇺🇸「纽约市」 178.171.60.0
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_6bd9e343-zone-isp_proxy1-ip-178.171.60.0
+  password: 5835feoz5lxi
+  dialer-proxy: 前置-机场
+- name: US-静态236🇺🇸「纽约市」 158.46.218.204
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_6bd9e343-zone-isp_proxy1-ip-158.46.218.204
+  password: 5835feoz5lxi
+  dialer-proxy: 前置-机场
+- name: US-静态237🇺🇸「洛杉矶」 185.97.2.123
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_6bd9e343-zone-isp_proxy1-ip-185.97.2.123
+  password: 5835feoz5lxi
+  dialer-proxy: 前置-机场
+- name: US-静态238🇺🇸「斯普林菲尔德」 161.77.185.70
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_6bd9e343-zone-isp_proxy1-ip-161.77.185.70
+  password: 5835feoz5lxi
+  dialer-proxy: 前置-机场
+- name: US-静态239🇺🇸「斯普林菲尔德」 161.77.80.10
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_6bd9e343-zone-isp_proxy1-ip-161.77.80.10
+  password: 5835feoz5lxi
+  dialer-proxy: 前置-机场
+- name: MX-静态240🇲🇽「墨西哥城」 178.171.104.29
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_724dcd4b-zone-isp_proxy1-ip-178.171.104.29
+  password: npo01dr8urly
+  dialer-proxy: 前置-机场
+- name: MX-静态241🇲🇽「墨西哥城」 178.171.104.31
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_724dcd4b-zone-isp_proxy1-ip-178.171.104.31
+  password: npo01dr8urly
+  dialer-proxy: 前置-机场
+- name: MX-静态242🇲🇽「墨西哥城」 178.171.104.95
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_724dcd4b-zone-isp_proxy1-ip-178.171.104.95
+  password: npo01dr8urly
+  dialer-proxy: 前置-机场
+- name: MX-静态243🇲🇽「克雷塔罗」 136.0.60.69
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_724dcd4b-zone-isp_proxy1-ip-136.0.60.69
+  password: npo01dr8urly
+  dialer-proxy: 前置-机场
+- name: DE-静态244🇩🇪「Frankfurt」 205.186.90.247
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_724dcd4b-zone-isp_proxy1-ip-205.186.90.247
+  password: npo01dr8urly
+  dialer-proxy: 前置-机场
+- name: DE-静态245🇩🇪「Frankfurt」 205.186.90.166
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_724dcd4b-zone-isp_proxy1-ip-205.186.90.166
+  password: npo01dr8urly
+  dialer-proxy: 前置-机场
+- name: MX-静态246🇲🇽「坎昆」 66.227.93.53
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_724dcd4b-zone-isp_proxy1-ip-66.227.93.53
+  password: npo01dr8urly
+  dialer-proxy: 前置-机场
+- name: MX-静态247🇲🇽「克雷塔罗」 136.0.60.218
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_724dcd4b-zone-isp_proxy1-ip-136.0.60.218
+  password: npo01dr8urly
+  dialer-proxy: 前置-机场
+- name: US-静态248🇺🇸「斯普林菲尔德」 161.77.223.27
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d8ebc93b-zone-isp_proxy1-ip-161.77.223.27
+  password: zx4g8h5dqbtd
+  dialer-proxy: 前置-机场
+- name: US-静态249🇺🇸「华盛顿特区」 193.223.103.133
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d8ebc93b-zone-isp_proxy1-ip-193.223.103.133
+  password: zx4g8h5dqbtd
+  dialer-proxy: 前置-机场
+- name: US-静态250🇺🇸「阿什本」 31.204.6.43
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d8ebc93b-zone-isp_proxy1-ip-31.204.6.43
+  password: zx4g8h5dqbtd
+  dialer-proxy: 前置-机场
+- name: US-静态251🇺🇸「华盛顿特区」 158.46.197.236
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f5ea9c3b-zone-isp_proxy1-ip-158.46.197.236
+  password: hofkkv12veu3
+  dialer-proxy: 前置-机场
+- name: US-静态252🇺🇸「盐湖城」 95.135.9.33
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f5ea9c3b-zone-isp_proxy1-ip-95.135.9.33
+  password: hofkkv12veu3
+  dialer-proxy: 前置-机场
+- name: US-静态253🇺🇸「纽约市」 178.171.63.144
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d8ebc93b-zone-isp_proxy1-ip-178.171.63.144
+  password: zx4g8h5dqbtd
+  dialer-proxy: 前置-机场
+- name: US-静态254🇺🇸「纽约市」 178.171.51.101
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f5ea9c3b-zone-isp_proxy1-ip-178.171.51.101
+  password: hofkkv12veu3
+  dialer-proxy: 前置-机场
+- name: US-静态255🇺🇸「丹佛」 193.160.74.188
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d8ebc93b-zone-isp_proxy1-ip-193.160.74.188
+  password: zx4g8h5dqbtd
+  dialer-proxy: 前置-机场
+- name: US-静态256🇺🇸「洛杉矶」 185.89.106.242
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f5ea9c3b-zone-isp_proxy1-ip-185.89.106.242
+  password: hofkkv12veu3
+  dialer-proxy: 前置-机场
+- name: US-静态257🇺🇸「纽约市」 178.171.32.165
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f5ea9c3b-zone-isp_proxy1-ip-178.171.32.165
+  password: hofkkv12veu3
+  dialer-proxy: 前置-机场
+- name: US-静态258🇺🇸「纽约市」 178.171.51.9
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d8ebc93b-zone-isp_proxy1-ip-178.171.51.9
+  password: zx4g8h5dqbtd
+  dialer-proxy: 前置-机场
+- name: US-静态259🇺🇸「纽约市」 158.46.129.78
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d8ebc93b-zone-isp_proxy1-ip-158.46.129.78
+  password: zx4g8h5dqbtd
+  dialer-proxy: 前置-机场
+- name: US-静态260🇺🇸「丹佛」 176.100.134.179
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f5ea9c3b-zone-isp_proxy1-ip-176.100.134.179
+  password: hofkkv12veu3
+  dialer-proxy: 前置-机场
+- name: US-静态261🇺🇸「纽约市」 31.204.22.253
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2545524b-zone-isp_proxy1-ip-31.204.22.253
+  password: 28ojnb0nbby0
+  dialer-proxy: 前置-机场
+- name: US-静态262🇺🇸「阿什本」 31.204.5.178
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2545524b-zone-isp_proxy1-ip-31.204.5.178
+  password: 28ojnb0nbby0
+  dialer-proxy: 前置-机场
+- name: US-静态263🇺🇸「斯普林菲尔德」 161.77.43.2
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2545524b-zone-isp_proxy1-ip-161.77.43.2
+  password: 28ojnb0nbby0
+  dialer-proxy: 前置-机场
+- name: US-静态264🇺🇸「多拉」 91.108.218.55
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2545524b-zone-isp_proxy1-ip-91.108.218.55
+  password: 28ojnb0nbby0
+  dialer-proxy: 前置-机场
+- name: US-静态265🇺🇸「洛杉矶」 185.89.109.199
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2545524b-zone-isp_proxy1-ip-185.89.109.199
+  password: 28ojnb0nbby0
+  dialer-proxy: 前置-机场
+- name: US-静态266🇺🇸「纽约市」 158.46.211.162
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2545524b-zone-isp_proxy1-ip-158.46.211.162
+  password: 28ojnb0nbby0
+  dialer-proxy: 前置-机场
+- name: US-静态267🇺🇸「旧金山」 64.49.190.6
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0a4f6a87-zone-isp_proxy1-ip-64.49.190.6
+  password: vs4t5g03sbv5
+  dialer-proxy: 前置-机场
+- name: US-静态268🇺🇸「纽约市」 31.105.208.20
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0a4f6a87-zone-isp_proxy1-ip-31.105.208.20
+  password: vs4t5g03sbv5
+  dialer-proxy: 前置-机场
+- name: US-静态269🇺🇸「梅萨」 168.158.49.17
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0a4f6a87-zone-isp_proxy1-ip-168.158.49.17
+  password: vs4t5g03sbv5
+  dialer-proxy: 前置-机场
+- name: US-静态270🇺🇸「梅萨」 168.158.191.61
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0a4f6a87-zone-isp_proxy1-ip-168.158.191.61
+  password: vs4t5g03sbv5
+  dialer-proxy: 前置-机场
+- name: US-静态271🇺🇸「纽约市」 158.46.217.178
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_cca6e638-zone-isp_proxy2-ip-158.46.217.178
+  password: e99tef0rx0qu
+  dialer-proxy: 前置-机场
+- name: US-静态272🇺🇸「华盛顿特区」 176.100.137.233
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_cca6e638-zone-isp_proxy2-ip-176.100.137.233
+  password: e99tef0rx0qu
+  dialer-proxy: 前置-机场
+- name: US-静态273🇺🇸「洛杉矶」 185.89.108.206
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_cca6e638-zone-isp_proxy2-ip-185.89.108.206
+  password: e99tef0rx0qu
+  dialer-proxy: 前置-机场
+- name: CA-静态274🇨🇦「渥太华」 178.171.105.100
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9d991f07-zone-isp_proxy2-ip-178.171.105.100
+  password: ix5vr2uz92l7
+  dialer-proxy: 前置-机场
+- name: CA-静态275🇨🇦「维多利亚」 80.254.218.21
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9d991f07-zone-isp_proxy2-ip-80.254.218.21
+  password: ix5vr2uz92l7
+  dialer-proxy: 前置-机场
+- name: CA-静态276🇨🇦「多伦多」 31.204.26.212
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9d991f07-zone-isp_proxy2-ip-31.204.26.212
+  password: ix5vr2uz92l7
+  dialer-proxy: 前置-机场
+- name: CA-静态277🇨🇦「维多利亚」 79.135.147.37
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9d991f07-zone-isp_proxy2-ip-79.135.147.37
+  password: ix5vr2uz92l7
+  dialer-proxy: 前置-机场
+- name: CA-静态278🇨🇦「渥太华」 104.232.207.242
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9d991f07-zone-isp_proxy2-ip-104.232.207.242
+  password: ix5vr2uz92l7
+  dialer-proxy: 前置-机场
+- name: IN-静态279🇮🇳「新德里」 178.171.103.199
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9d991f07-zone-isp_proxy1-ip-178.171.103.199
+  password: 5yq5ad16scw4
+  dialer-proxy: 前置-机场
+- name: CA-静态280🇨🇦「多伦多」 80.243.230.122
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9d991f07-zone-isp_proxy1-ip-80.243.230.122
+  password: 5yq5ad16scw4
+  dialer-proxy: 前置-机场
+- name: CA-静态281🇨🇦「渥太华」 31.204.53.156
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9d991f07-zone-isp_proxy1-ip-31.204.53.156
+  password: 5yq5ad16scw4
+  dialer-proxy: 前置-机场
+- name: IN-静态282🇮🇳「新德里」 104.239.15.93
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9d991f07-zone-isp_proxy1-ip-104.239.15.93
+  password: 5yq5ad16scw4
+  dialer-proxy: 前置-机场
+- name: US-静态283🇺🇸「Ashburn」 31.204.8.21
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_be493f89-zone-isp_proxy1-ip-31.204.8.21
+  password: 8qvbh0y67o6f
+  dialer-proxy: 前置-机场
+- name: US-静态284🇺🇸「纽约市」 31.204.22.88
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_be493f89-zone-isp_proxy1-ip-31.204.22.88
+  password: 8qvbh0y67o6f
+  dialer-proxy: 前置-机场
+- name: US-静态285🇺🇸「纽约市」 178.171.50.62
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_be493f89-zone-isp_proxy1-ip-178.171.50.62
+  password: 8qvbh0y67o6f
+  dialer-proxy: 前置-机场
+- name: US-静态286🇺🇸「纽约市」 109.203.191.66
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_be493f89-zone-isp_proxy1-ip-109.203.191.66
+  password: 8qvbh0y67o6f
+  dialer-proxy: 前置-机场
+- name: US-静态287🇺🇸「丹佛」 213.109.188.3
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_be493f89-zone-isp_proxy1-ip-213.109.188.3
+  password: 8qvbh0y67o6f
+  dialer-proxy: 前置-机场
+- name: US-静态288🇺🇸「纽约市」 158.46.222.69
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_be493f89-zone-isp_proxy1-ip-158.46.222.69
+  password: 8qvbh0y67o6f
+  dialer-proxy: 前置-机场
+- name: US-静态289🇺🇸「达拉斯」 72.56.177.239
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_be493f89-zone-isp_proxy1-ip-72.56.177.239
+  password: 8qvbh0y67o6f
+  dialer-proxy: 前置-机场
+- name: US-静态290🇺🇸「Ashburn」 31.204.14.6
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_6ebcf69b-zone-isp_proxy1-ip-31.204.14.6
+  password: 8wztpn3p074b
+  dialer-proxy: 前置-机场
+- name: US-静态291🇺🇸「纽约市」 158.46.209.56
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_6ebcf69b-zone-isp_proxy1-ip-158.46.209.56
+  password: 8wztpn3p074b
+  dialer-proxy: 前置-机场
+- name: US-静态292🇺🇸「达拉斯」 178.171.1.104
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_6ebcf69b-zone-isp_proxy1-ip-178.171.1.104
+  password: 8wztpn3p074b
+  dialer-proxy: 前置-机场
+- name: US-静态293🇺🇸「多拉」 91.108.204.172
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-91.108.204.172
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态294🇺🇸「纽约市」 31.204.25.167
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-31.204.25.167
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态295🇺🇸「达拉斯」 178.171.12.231
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-178.171.12.231
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态296🇺🇸「纽约市」 178.171.85.96
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-178.171.85.96
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态297🇺🇸「多拉」 91.108.219.91
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-91.108.219.91
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态298🇺🇸「斯普林菲尔德」 161.77.162.115
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-161.77.162.115
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态299🇺🇸「纽约市」 31.204.17.153
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-31.204.17.153
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态300🇺🇸「达拉斯」 176.100.138.134
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-176.100.138.134
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态301🇺🇸「洛杉矶」 185.97.2.79
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-185.97.2.79
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态302🇺🇸「纽约市」 31.204.19.152
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-31.204.19.152
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态303🇺🇸「盐湖城」 95.135.22.146
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-95.135.22.146
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态304🇺🇸「纽约市」 158.46.131.47
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-158.46.131.47
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态305🇺🇸「达拉斯」 72.56.170.31
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-72.56.170.31
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态306🇺🇸「纽约市」 158.46.221.161
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-158.46.221.161
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态307🇺🇸「迈阿密」 213.109.190.25
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-213.109.190.25
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态308🇺🇸「达拉斯」 72.56.169.12
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-72.56.169.12
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: US-静态309🇺🇸「纽约市」 178.171.61.0
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_7116fe69-zone-isp_proxy1-ip-178.171.61.0
+  password: m13kmg5kmua9
+  dialer-proxy: 前置-机场
+- name: SG-静态310🇸🇬「新加坡」 178.171.101.129
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f2ed6aa9-zone-isp_proxy2-ip-178.171.101.129
+  password: ovt6igk8z39f
+  dialer-proxy: 前置-机场
+- name: US-静态311🇺🇸「Ashburn」 31.204.8.36
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9851d538-zone-isp_proxy1-ip-31.204.8.36
+  password: n0ly2psz6ma1
+  dialer-proxy: 前置-机场
+- name: US-静态312🇺🇸「斯普林菲尔德」 161.77.139.141
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9851d538-zone-isp_proxy1-ip-161.77.139.141
+  password: n0ly2psz6ma1
+  dialer-proxy: 前置-机场
+- name: US-静态313🇺🇸「纽约市」 31.204.24.199
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9851d538-zone-isp_proxy1-ip-31.204.24.199
+  password: n0ly2psz6ma1
+  dialer-proxy: 前置-机场
+- name: US-静态314🇺🇸「华盛顿特区」 176.100.137.249
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9851d538-zone-isp_proxy1-ip-176.100.137.249
+  password: n0ly2psz6ma1
+  dialer-proxy: 前置-机场
+- name: US-静态315🇺🇸「盐湖城」 92.112.17.86
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9851d538-zone-isp_proxy1-ip-92.112.17.86
+  password: n0ly2psz6ma1
+  dialer-proxy: 前置-机场
+- name: US-静态316🇺🇸「洛杉矶」 185.97.2.223
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9851d538-zone-isp_proxy1-ip-185.97.2.223
+  password: n0ly2psz6ma1
+  dialer-proxy: 前置-机场
+- name: US-静态317🇺🇸「纽约市」 158.46.217.245
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9851d538-zone-isp_proxy1-ip-158.46.217.245
+  password: n0ly2psz6ma1
+  dialer-proxy: 前置-机场
+- name: SG-静态318🇸🇬「新加坡」 96.126.154.158
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e2925ee9-zone-isp_proxy1-ip-96.126.154.158
+  password: 0wej8982xiek
+  dialer-proxy: 前置-机场
+- name: SG-静态319🇸🇬「新加坡」 212.68.188.45
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e2925ee9-zone-isp_proxy1-ip-212.68.188.45
+  password: 0wej8982xiek
+  dialer-proxy: 前置-机场
+- name: SG-静态320🇸🇬「新加坡」 96.126.152.129
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e2925ee9-zone-isp_proxy1-ip-96.126.152.129
+  password: 0wej8982xiek
+  dialer-proxy: 前置-机场
+- name: SG-静态321🇸🇬「新加坡」 96.126.154.153
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_99ec82c6-zone-isp_proxy1-ip-96.126.154.153
+  password: 74tr4m1hdjit
+  dialer-proxy: 前置-机场
+- name: SG-静态322🇸🇬「新加坡」 96.126.153.119
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_99ec82c6-zone-isp_proxy1-ip-96.126.153.119
+  password: 74tr4m1hdjit
+  dialer-proxy: 前置-机场
+- name: SG-静态323🇸🇬「新加坡」 96.126.152.20
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_99ec82c6-zone-isp_proxy1-ip-96.126.152.20
+  password: 74tr4m1hdjit
+  dialer-proxy: 前置-机场
+- name: US-静态324🇺🇸「旧金山」 64.49.184.110
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_be493f89-zone-isp_proxy1-ip-64.49.184.110
+  password: 8qvbh0y67o6f
+  dialer-proxy: 前置-机场
+- name: US-静态325🇺🇸「盐湖城」 95.135.33.243
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_5a7b454e-zone-isp_proxy1-ip-95.135.33.243
+  password: rrx1ukd1cuaq
+  dialer-proxy: 前置-机场
+- name: JP-静态326🇯🇵「东京」 133.169.3.135
+  type: http
+  server: 133.169.3.135
+  port: 6810
+  username: 1lm0dKnHb38R
+  password: uluCyVRgfSL4
+  dialer-proxy: 前置-机场
+- name: US-静态327🇺🇸「洛杉矶」 173.213.99.167
+  type: http
+  server: 173.213.99.167
+  port: 3137
+  username: u5g0clMaKPBb5
+  password: kyEQ4JNiJwdoz4Rl
+  dialer-proxy: 前置-机场
+- name: 动态-静态328🌐「Oxylabs动态出口」 disp.oxylabs.io
+  type: http
+  server: disp.oxylabs.io
+  port: 8002
+  username: disp_c0aefd0b
+  password: lRTre5b4_qv+
+  dialer-proxy: 前置-机场
+- name: 动态-静态329🌐「Oxylabs动态出口」 isp.oxylabs.io
+  type: http
+  server: isp.oxylabs.io
+  port: 8001
+  username: isp_cc91a649
+  password: =4wl_b4fYkLG
+  dialer-proxy: 前置-机场
+- name: 🆓无敌前置-前置-09
+  port: 443
+  server: 142.44.210.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓无敌前置-前置-19
+  port: 443
+  server: 62.90.77.30
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓无敌前置-前置-35
+  port: 443
+  server: 103.86.117.202
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓无敌前置-前置-27
+  password: RRWtX6XP
+  port: 62000
+  server: 203.84.138.59
+  type: socks5
+  username: 9tcjLp2W
+  udp: true
+- name: 🆓无敌前置-前置-32
+  password: None
+  port: 443
+  server: 193.233.75.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓无敌前置-前置-40
+  port: 443
+  server: 151.115.54.133
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓无敌前置-前置-04
+  type: http
+  server: 159.69.94.125
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🆓无敌前置-前置-11
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🆓无敌前置-前置-12
+  type: http
+  server: 51.15.185.53
+  port: 443
+  tls: true
+  sni: 51.15.185.53
+  skip-cert-verify: true
+- name: 🆓无敌前置-前置-14
+  password: None
+  port: 8081
+  server: 31.32.19.111
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: 🆓无敌前置-前置-06
+  type: http
+  server: 213.109.163.119
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🆓无敌前置-前置-08
+  type: http
+  server: 82.64.255.151
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: 🆓公益-🇨🇦[www.v2nodes.com] ss-CA-#2
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.99
+  type: ss
+- cipher: aes-256-gcm
+  name: 🆓公益-🇨🇦CA_1|1.4MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.117
+  type: ss
+  udp: true
+- type: vless
+  server: 173.232.182.115
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  servername: cloudflare.com
+  name: 🆓wzm-[246ms] 美国_得克萨斯州_04
+- type: vmess
+  server: 173.232.182.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: 🆓wzm-[248ms] 美国_得克萨斯州_03
+- cipher: aes-256-gcm
+  name: 🆓wzm-[296ms] shadowsocks-217864#2
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.72
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🆓wzm-[296ms] vless-2176786329
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 76.9.109.79
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- type: ss
+  name: 🆓wzm-[299ms] 乌克兰(mibei77.com 米贝
+  server: 178.93.212.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- alterId: 0
+  cipher: auto
+  name: 🆓wzm-[300ms] vmess-2194973262
+  network: tcp
+  port: 1270
+  server: 173.232.182.62
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- type: vless
+  name: 🆓wzm-[303ms] US美国(mibei77.com 米
+  server: 173.232.182.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vmess
+  name: 🆓wzm-[307ms] US美国(mibei77.com 米
+  server: 76.9.109.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🆓wzm-[307ms] 🇺🇸US_1662|1.4MB/s|
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 76.9.109.26
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: 🆓sun-🇺🇸 美国 | USA 11
+  server: 40.27.216.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🆓sun-🇺🇸 美国 | USA 8
+  server: 185.155.103.8
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🆓sun-🇺🇸 美国 | USA 7
+  server: 76.9.109.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 前置-04
+  type: http
+  server: 159.69.94.125
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 前置-11
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 前置-12
+  type: http
+  server: 51.15.185.53
+  port: 443
+  tls: true
+  sni: 51.15.185.53
+  skip-cert-verify: true
+- name: 前置-14
+  password: None
+  port: 8081
+  server: 31.32.19.111
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: 前置-15
+  port: 8090
+  server: 217.181.201.254
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 前置-17
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- cipher: aes-256-gcm
+  name: 前置-26
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  type: ss
+  udp: true
+- name: 前置-06
+  type: http
+  server: 213.109.163.119
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 前置-08
+  type: http
+  server: 82.64.255.151
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: 前置-10
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 前置-13
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 前置-16
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  type: ss
+  udp: true
+- alpn:
+  - h3
+  congestion-controller: bbr
+  disable-sni: false
+  name: 前置-33
+  password: alvin9999.com
+  port: 33556
+  reduce-rtt: false
+  server: 198.247.70.193
+  skip-cert-verify: true
+  sni: quick2.634570.xyz
+  type: tuic
+  udp-relay-mode: native
+  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+- name: 前置-01
+  type: http
+  server: 193.233.75.115
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 前置-09
+  type: http
+  server: 51.15.185.53
+  port: 443
+  skip-cert-verify: true
+  tls: true
+- name: 前置-24
+  password: ''
+  port: 443
+  server: 149.88.21.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 前置-28
+  password: None
+  port: 443
+  server: 37.120.156.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 前置-31
+  password: ''
+  port: 443
+  server: 185.216.35.66
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 前置-40
+  type: trojan
+  server: aws-jp02v4.52pokemon66.cc
+  port: 443
+  password: d7d5d841-b95a-46a0-b4a1-79a66cc49750
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+profile:
+  store-selected: true
+proxy-groups:
+- name: 前置-机场
+  type: select
+  proxies:
+  - 🇮🇹 025  | ⬇️ 379KB/s
+  - 🇮🇹 026  | ⬇️ 1MB/s
+  - 🇮🇹 028  | ⬇️ 73KB/s
+  - 🇮🇹 030  | ⬇️ 333KB/s
+  - 🇮🇹 036  | ⬇️ 3MB/s
+  - 🇮🇹 045  | ⬇️ 1KB/s
+  - 🇮🇹 054  | ⬇️ 3MB/s
+  - 🇮🇹 060  | ⬇️ 413KB/s
+  - 🇮🇹 066  | ⬇️ 1MB/s
+  - 🇮🇹 067  | ⬇️ 2MB/s
+  - 🆓无敌前置-前置-09
+  - 🆓无敌前置-前置-19
+  - 🆓无敌前置-前置-35
+  - 🆓无敌前置-前置-27
+  - 🆓无敌前置-前置-32
+  - 🆓无敌前置-前置-40
+  - 🆓无敌前置-前置-04
+  - 🆓无敌前置-前置-11
+  - 🆓无敌前置-前置-12
+  - 🆓无敌前置-前置-14
+  - 🆓无敌前置-前置-06
+  - 🆓无敌前置-前置-08
+  - 🆓公益-🇨🇦[www.v2nodes.com] ss-CA-#2
+  - 🆓公益-🇨🇦CA_1|1.4MB/s
+  - 🆓wzm-[246ms] 美国_得克萨斯州_04
+  - 🆓wzm-[248ms] 美国_得克萨斯州_03
+  - 🆓wzm-[296ms] shadowsocks-217864#2
+  - 🆓wzm-[296ms] vless-2176786329
+  - 🆓wzm-[299ms] 乌克兰(mibei77.com 米贝
+  - 🆓wzm-[300ms] vmess-2194973262
+  - 🆓wzm-[303ms] US美国(mibei77.com 米
+  - 🆓wzm-[307ms] US美国(mibei77.com 米
+  - 🆓wzm-[307ms] 🇺🇸US_1662|1.4MB/s|
+  - 🆓sun-🇺🇸 美国 | USA 11
+  - 🆓sun-🇺🇸 美国 | USA 8
+  - 🆓sun-🇺🇸 美国 | USA 7
+  - 前置-04
+  - 前置-11
+  - 前置-12
+  - 前置-14
+  - 前置-15
+  - 前置-17
+  - 前置-26
+  - 前置-06
+  - 前置-08
+  - 前置-10
+  - 前置-13
+  - 前置-16
+  - 前置-33
+  - 前置-01
+  - 前置-09
+  - 前置-24
+  - 前置-28
+  - 前置-31
+  - 前置-40
+  - 👉第一步·先选前置（挑绿的节点）
+- name: 落地-US-ISP
+  type: select
+  proxies:
+  - US-静态01🇺🇸「阿什本」 31.204.4.103
+  - SK-静态02🇸🇰「布拉迪斯拉发」 166.0.228.75
+  - US-静态03🇺🇸「纽约」 158.46.221.64
+  - US-静态04🇺🇸「紐約」 158.46.208.109
+  - US-静态05🇺🇸「紐約」 178.171.84.90
+  - US-静态06🇺🇸「紐約」 158.46.216.138
+  - US-静态07🇺🇸「阿什本」 31.204.5.99
+  - US-静态08🇺🇸「紐約」 31.204.17.159
+  - US-静态09🇺🇸「紐約」 178.171.35.250
+  - BR-静态10🇧🇷「里约热内卢」 85.28.36.102
+  - US-静态11🇺🇸「達拉斯」 72.56.178.226
+  - US-静态12🇺🇸「紐約」 158.46.222.228
+  - SG-静态13🇸🇬「新加坡」 96.126.152.198
+  - NO-静态14🇳🇴「奥斯陆」 109.238.203.133
+  - SG-静态15🇸🇬「新加坡」 31.204.27.15
+  - SG-静态16🇸🇬「新加坡」 96.126.153.67
+  - US-静态17🇺🇸「迈阿密」 178.171.9.72
+  - US-静态18🇺🇸「紐約」 178.171.60.247
+  - US-静态19🇺🇸「华盛顿特区」 193.223.103.105
+  - US-静态20🇺🇸「紐約」 31.204.22.11
+  - US-静态21🇺🇸「谢里登」 72.56.165.92
+  - US-静态22🇺🇸「紐約」 178.171.85.82
+  - US-静态23🇺🇸「洛杉矶」 185.89.104.118
+  - US-静态24🇺🇸「迈阿密」 178.171.6.155
+  - US-静态25🇺🇸「盐湖城」 92.112.16.117
+  - US-静态26🇺🇸「紐約」 158.46.129.28
+  - US-静态27🇺🇸「紐約」 158.46.212.215
+  - US-静态28🇺🇸「Ashburn」 31.204.12.109
+  - TW-静态29🇹🇼「台北市」 102.134.38.153
+  - TW-静态30🇹🇼「台北市」 102.134.36.159
+  - US-静态31🇺🇸「阿什本」 31.204.6.92
+  - US-静态32🇺🇸「斯普林菲尔德」 161.77.62.18
+  - US-静态33🇺🇸「斯普林菲尔德」 161.77.139.43
+  - US-静态34🇺🇸「紐約」 31.204.18.224
+  - US-静态35🇺🇸「丹佛」 193.160.75.240
+  - US-静态36🇺🇸「達拉斯」 72.56.178.129
+  - US-静态37🇺🇸「丹佛」 91.108.223.18
+  - US-静态38🇺🇸「丹佛」 91.108.221.226
+  - US-静态39🇺🇸「迈阿密」 178.171.1.43
+  - US-静态40🇺🇸「迈阿密」 178.171.4.119
+  - US-静态41🇺🇸「紐約」 158.46.222.50
+  - US-静态42🇺🇸「丹佛」 91.108.222.149
+  - US-静态43🇺🇸「洛杉矶」 185.97.1.79
+  - US-静态44🇺🇸「迈阿密」 91.108.207.19
+  - US-静态45🇺🇸「紐約」 158.46.213.191
+  - US-静态46🇺🇸「紐約」 158.46.209.79
+  - US-静态47🇺🇸「迈阿密」 178.171.8.192
+  - US-静态48🇺🇸「丹佛」 193.160.74.111
+  - US-静态49🇺🇸「紐約」 178.171.51.190
+  - US-静态50🇺🇸「洛杉矶」 185.89.104.215
+  - US-静态51🇺🇸「华盛顿特区」 176.100.136.77
+  - US-静态52🇺🇸「洛杉矶」 185.89.108.135
+  - US-静态53🇺🇸「紐約」 178.171.60.114
+  - US-静态54🇺🇸「迈阿密」 178.171.0.8
+  - US-静态55🇺🇸「盐湖城」 92.112.17.169
+  - US-静态56🇺🇸「紐約」 158.46.209.214
+  - US-静态57🇺🇸「华盛顿特区」 158.46.198.73
+  - US-静态58🇺🇸「迈阿密」 178.171.12.48
+  - US-静态59🇺🇸「洛杉矶」 185.89.105.66
+  - US-静态60🇺🇸「紐約」 158.46.128.153
+  - AU-静态61🇦🇺「Mascot」 205.186.100.47
+  - AU-静态62🇦🇺「Mascot」 144.225.41.162
+  - US-静态63🇺🇸「Ashburn」 31.204.12.148
+  - US-静态64🇺🇸「紐約」 158.46.216.253
+  - US-静态65🇺🇸「华盛顿特区」 158.46.196.55
+  - US-静态66🇺🇸「紐約」 178.171.48.145
+  - US-静态67🇺🇸「斯普林菲尔德」 161.77.160.103
+  - US-静态68🇺🇸「丹佛」 213.109.188.183
+  - US-静态69🇺🇸「华盛顿特区」 176.100.141.101
+  - US-静态70🇺🇸「紐約」 31.204.23.66
+  - US-静态71🇺🇸「紐約」 158.46.221.235
+  - US-静态72🇺🇸「紐約」 31.204.21.146
+  - US-静态73🇺🇸「紐約」 31.204.18.162
+  - US-静态74🇺🇸「紐約」 31.204.16.90
+  - US-静态75🇺🇸「達拉斯」 72.56.164.160
+  - US-静态76🇺🇸「紐約」 31.204.22.22
+  - US-静态77🇺🇸「斯普林菲尔德」 161.77.237.58
+  - US-静态78🇺🇸「斯普林菲尔德」 161.77.139.101
+  - US-静态79🇺🇸「紐約」 31.105.239.41
+  - US-静态80🇺🇸「紐約」 75.153.121.214
+  - US-静态81🇺🇸「洛杉矶」 185.97.0.166
+  - US-静态82🇺🇸「阿什本」 31.204.7.208
+  - US-静态83🇺🇸「紐約」 31.204.21.58
+  - US-静态84🇺🇸「迈阿密」 178.171.0.235
+  - US-静态85🇺🇸「迈阿密」 91.108.219.230
+  - US-静态86🇺🇸「迈阿密」 91.108.207.118
+  - US-静态87🇺🇸「盐湖城」 95.135.29.145
+  - US-静态88🇺🇸「斯普林菲尔德」 161.77.121.192
+  - US-静态89🇺🇸「紐約」 31.204.20.161
+  - US-静态90🇺🇸「迈阿密」 178.171.15.39
+  - US-静态91🇺🇸「迈阿密」 178.171.8.15
+  - US-静态92🇺🇸「盐湖城」 92.112.19.185
+  - US-静态93🇺🇸「迈阿密」 91.108.218.245
+  - US-静态94🇺🇸「紐約」 158.46.131.99
+  - US-静态95🇺🇸「紐約」 178.171.48.94
+  - US-静态96🇺🇸「Newark」 45.133.136.32
+  - US-静态97🇺🇸「迈阿密」 178.171.7.219
+  - US-静态98🇺🇸「紐約」 178.171.61.129
+  - US-静态99🇺🇸「丹佛」 91.108.222.72
+  - US-静态100🇺🇸「斯普林菲尔德」 161.77.43.65
+  - US-静态101🇺🇸「丹佛」 176.100.135.60
+  - US-静态102🇺🇸「丹佛」 91.108.223.139
+  - US-静态103🇺🇸「紐約」 158.46.131.92
+  - US-静态104🇺🇸「迈阿密」 178.171.8.214
+  - US-静态105🇺🇸「紐約」 178.171.35.221
+  - US-静态106🇺🇸「紐約」 178.171.34.72
+  - US-静态107🇺🇸「紐約」 31.204.16.249
+  - US-静态108🇺🇸「洛杉矶」 185.97.0.246
+  - US-静态109🇺🇸「华盛顿特区」 158.46.198.81
+  - US-静态110🇺🇸「盐湖城」 92.112.19.77
+  - US-静态111🇺🇸「斯普林菲尔德」 161.77.122.226
+  - US-静态112🇺🇸「斯普林菲尔德」 161.77.122.186
+  - GR-静态113🇬🇷「科林斯」 46.20.96.71
+  - US-静态114🇺🇸「盐湖城」 46.203.89.69
+  - US-静态115🇺🇸「紐約」 158.46.130.136
+  - US-静态116🇺🇸「紐約」 158.46.221.175
+  - US-静态117🇺🇸「丹佛」 176.100.135.212
+  - US-静态118🇺🇸「紐約」 158.46.131.28
+  - US-静态119🇺🇸「洛杉矶」 185.97.3.214
+  - US-静态120🇺🇸「紐約」 158.46.219.123
+  - US-静态121🇺🇸「迈阿密」 91.108.216.151
+  - US-静态122🇺🇸「迈阿密」 176.100.138.229
+  - US-静态123🇺🇸「紐約」 158.46.209.2
+  - US-静态124🇺🇸「盐湖城」 92.112.88.166
+  - US-静态125🇺🇸「Ashburn」 31.204.10.157
+  - US-静态126🇺🇸「阿什本」 31.204.5.86
+  - US-静态127🇺🇸「紐約」 31.204.24.84
+  - US-静态128🇺🇸「紐約」 31.204.16.64
+  - US-静态129🇺🇸「迈阿密」 91.108.204.214
+  - US-静态130🇺🇸「洛杉矶」 185.97.0.212
+  - US-静态131🇺🇸「洛杉矶」 185.89.107.206
+  - US-静态132🇺🇸「斯普林菲尔德」 161.77.185.188
+  - US-静态133🇺🇸「迈阿密」 178.171.4.212
+  - US-静态134🇺🇸「紐約」 109.203.191.82
+  - US-静态135🇺🇸「洛杉矶」 185.89.108.73
+  - US-静态136🇺🇸「盐湖城」 95.135.29.225
+  - US-静态137🇺🇸「盐湖城」 92.112.13.194
+  - US-静态138🇺🇸「紐約」 178.171.85.66
+  - US-静态139🇺🇸「华盛顿特区」 158.46.196.236
+  - US-静态140🇺🇸「迈阿密」 178.171.0.137
+  - US-静态141🇺🇸「紐約」 158.46.216.71
+  - US-静态142🇺🇸「洛杉矶」 185.89.104.230
+  - US-静态143🇺🇸「迈阿密」 213.109.190.253
+  - US-静态144🇺🇸「紐約」 31.105.233.218
+  - US-静态145🇺🇸「紐約」 178.171.35.144
+  - US-静态146🇺🇸「紐約」 31.204.19.171
+  - US-静态147🇺🇸「阿什本」 31.204.4.52
+  - US-静态148🇺🇸「迈阿密」 91.108.217.150
+  - US-静态149🇺🇸「迈阿密」 178.171.7.57
+  - US-静态150🇺🇸「丹佛」 91.108.220.134
+  - US-静态151🇺🇸「紐約」 158.46.214.234
+  - US-静态152🇺🇸「华盛顿特区」 158.46.197.241
+  - US-静态153🇺🇸「华盛顿特区」 158.46.196.41
+  - US-静态154🇺🇸「迈阿密」 176.100.138.42
+  - US-静态155🇺🇸「紐約」 178.171.124.173
+  - US-静态156🇺🇸「紐約」 31.204.24.124
+  - US-静态157🇺🇸「洛杉矶」 185.97.2.127
+  - US-静态158🇺🇸「紐約」 158.46.217.42
+  - US-静态159🇺🇸「紐約」 158.46.209.96
+  - US-静态160🇺🇸「紐約」 31.204.22.113
+  - US-静态161🇺🇸「丹佛」 91.108.222.252
+  - US-静态162🇺🇸「梅薩」 168.158.163.92
+  - US-静态163🇺🇸「達拉斯」 31.98.220.203
+  - US-静态164🇺🇸「斯普林菲尔德」 161.77.122.189
+  - US-静态165🇺🇸「梅薩」 168.158.111.146
+  - US-静态166🇺🇸「梅薩」 168.158.25.62
+  - US-静态167🇺🇸「紐約」 31.105.136.25
+  - US-静态168🇺🇸「紐約」 31.105.156.247
+  - US-静态169🇺🇸「紐約」 31.105.186.198
+  - US-静态170🇺🇸「梅薩」 168.158.95.226
+  - US-静态171🇺🇸「斯普林菲尔德」 161.77.162.166
+  - US-静态172🇺🇸「盐湖城」 95.135.35.44
+  - US-静态173🇺🇸「紐約」 31.204.22.91
+  - US-静态174🇺🇸「洛杉矶」 185.81.185.200
+  - US-静态175🇺🇸「紐約」 178.171.126.13
+  - US-静态176🇺🇸「迈阿密」 178.171.7.163
+  - US-静态177🇺🇸「紐約」 178.171.50.242
+  - US-静态178🇺🇸「斯普林菲尔德」 161.77.185.252
+  - US-静态179🇺🇸「华盛顿特区」 176.100.137.119
+  - US-静态180🇺🇸「紐約」 178.171.61.26
+  - US-静态181🇺🇸「紐約」 178.171.85.71
+  - US-静态182🇺🇸「洛杉矶」 185.89.108.44
+  - US-静态183🇺🇸「紐約」 178.171.48.4
+  - US-静态184🇺🇸「紐約」 75.153.65.22
+  - US-静态185🇺🇸「迈阿密」 91.108.206.104
+  - US-静态186🇺🇸「Ashburn」 31.204.15.204
+  - US-静态187🇺🇸「洛杉矶」 158.46.201.218
+  - US-静态188🇺🇸「梅薩」 168.158.229.88
+  - US-静态189🇺🇸「達拉斯」 213.109.191.255
+  - US-静态190🇺🇸「斯普林菲尔德」 161.77.237.16
+  - US-静态191🇺🇸「梅薩」 168.158.38.145
+  - US-静态192🇺🇸「紐約」 158.46.129.93
+  - US-静态193🇺🇸「梅薩」 168.158.192.38
+  - US-静态194🇺🇸「紐約」 158.46.220.243
+  - US-静态195🇺🇸「紐約」 178.171.49.208
+  - US-静态196🇺🇸「华盛顿特区」 176.100.139.152
+  - US-静态197🇺🇸「紐約」 178.171.127.245
+  - US-静态198🇺🇸「丹佛」 91.108.220.3
+  - US-静态199🇺🇸「盐湖城」 92.112.13.127
+  - US-静态200🇺🇸「华盛顿特区」 158.46.198.111
+  - US-静态201🇺🇸「紐約」 31.204.24.222
+  - US-静态202🇺🇸「洛杉矶」 185.97.0.43
+  - US-静态203🇺🇸「紐約」 178.171.49.217
+  - US-静态204🇺🇸「紐約」 75.153.73.81
+  - US-静态205🇺🇸「迈阿密」 91.108.219.82
+  - US-静态206🇺🇸「盐湖城」 92.112.78.236
+  - US-静态207🇺🇸「丹佛」 91.108.223.75
+  - US-静态208🇺🇸「紐約」 178.171.124.37
+  - US-静态209🇺🇸「盐湖城」 92.112.17.203
+  - US-静态210🇺🇸「梅薩」 168.158.245.137
+  - US-静态211🇺🇸「梅薩」 168.158.137.103
+  - US-静态212🇺🇸「紐約」 178.171.49.16
+  - US-静态213🇺🇸「梅萨」 168.158.207.6
+  - US-静态214🇺🇸「纽约市」 31.105.180.68
+  - DK-静态215🇩🇰「哥本哈根」 178.171.55.82
+  - LV-静态216🇱🇻「里加」 176.106.101.21
+  - NO-静态217🇳🇴「奥斯陆」 212.102.156.165
+  - CL-静态218🇨🇱「圣地亚哥」 178.171.36.115
+  - US-静态219🇺🇸「纽约市」 158.46.214.182
+  - US-静态220🇺🇸「丹佛」 193.160.75.189
+  - US-静态221🇺🇸「纽约市」 178.171.125.85
+  - US-静态222🇺🇸「纽约市」 31.204.23.174
+  - US-静态223🇺🇸「多拉」 91.108.205.148
+  - US-静态224🇺🇸「盐湖城」 46.202.48.27
+  - US-静态225🇺🇸「多拉」 91.108.217.64
+  - US-静态226🇺🇸「洛杉矶」 185.89.105.28
+  - US-静态227🇺🇸「纽约市」 158.46.130.76
+  - US-静态228🇺🇸「纽约市」 158.46.218.172
+  - US-静态229🇺🇸「纽约市」 158.46.219.172
+  - US-静态230🇺🇸「阿什本」 31.204.6.230
+  - US-静态231🇺🇸「达拉斯」 176.100.138.150
+  - US-静态232🇺🇸「多拉」 91.108.219.101
+  - US-静态233🇺🇸「华盛顿特区」 193.223.103.222
+  - US-静态234🇺🇸「洛杉矶」 185.97.3.65
+  - US-静态235🇺🇸「纽约市」 178.171.60.0
+  - US-静态236🇺🇸「纽约市」 158.46.218.204
+  - US-静态237🇺🇸「洛杉矶」 185.97.2.123
+  - US-静态238🇺🇸「斯普林菲尔德」 161.77.185.70
+  - US-静态239🇺🇸「斯普林菲尔德」 161.77.80.10
+  - MX-静态240🇲🇽「墨西哥城」 178.171.104.29
+  - MX-静态241🇲🇽「墨西哥城」 178.171.104.31
+  - MX-静态242🇲🇽「墨西哥城」 178.171.104.95
+  - MX-静态243🇲🇽「克雷塔罗」 136.0.60.69
+  - DE-静态244🇩🇪「Frankfurt」 205.186.90.247
+  - DE-静态245🇩🇪「Frankfurt」 205.186.90.166
+  - MX-静态246🇲🇽「坎昆」 66.227.93.53
+  - MX-静态247🇲🇽「克雷塔罗」 136.0.60.218
+  - US-静态248🇺🇸「斯普林菲尔德」 161.77.223.27
+  - US-静态249🇺🇸「华盛顿特区」 193.223.103.133
+  - US-静态250🇺🇸「阿什本」 31.204.6.43
+  - US-静态251🇺🇸「华盛顿特区」 158.46.197.236
+  - US-静态252🇺🇸「盐湖城」 95.135.9.33
+  - US-静态253🇺🇸「纽约市」 178.171.63.144
+  - US-静态254🇺🇸「纽约市」 178.171.51.101
+  - US-静态255🇺🇸「丹佛」 193.160.74.188
+  - US-静态256🇺🇸「洛杉矶」 185.89.106.242
+  - US-静态257🇺🇸「纽约市」 178.171.32.165
+  - US-静态258🇺🇸「纽约市」 178.171.51.9
+  - US-静态259🇺🇸「纽约市」 158.46.129.78
+  - US-静态260🇺🇸「丹佛」 176.100.134.179
+  - US-静态261🇺🇸「纽约市」 31.204.22.253
+  - US-静态262🇺🇸「阿什本」 31.204.5.178
+  - US-静态263🇺🇸「斯普林菲尔德」 161.77.43.2
+  - US-静态264🇺🇸「多拉」 91.108.218.55
+  - US-静态265🇺🇸「洛杉矶」 185.89.109.199
+  - US-静态266🇺🇸「纽约市」 158.46.211.162
+  - US-静态267🇺🇸「旧金山」 64.49.190.6
+  - US-静态268🇺🇸「纽约市」 31.105.208.20
+  - US-静态269🇺🇸「梅萨」 168.158.49.17
+  - US-静态270🇺🇸「梅萨」 168.158.191.61
+  - US-静态271🇺🇸「纽约市」 158.46.217.178
+  - US-静态272🇺🇸「华盛顿特区」 176.100.137.233
+  - US-静态273🇺🇸「洛杉矶」 185.89.108.206
+  - CA-静态274🇨🇦「渥太华」 178.171.105.100
+  - CA-静态275🇨🇦「维多利亚」 80.254.218.21
+  - CA-静态276🇨🇦「多伦多」 31.204.26.212
+  - CA-静态277🇨🇦「维多利亚」 79.135.147.37
+  - CA-静态278🇨🇦「渥太华」 104.232.207.242
+  - IN-静态279🇮🇳「新德里」 178.171.103.199
+  - CA-静态280🇨🇦「多伦多」 80.243.230.122
+  - CA-静态281🇨🇦「渥太华」 31.204.53.156
+  - IN-静态282🇮🇳「新德里」 104.239.15.93
+  - US-静态283🇺🇸「Ashburn」 31.204.8.21
+  - US-静态284🇺🇸「纽约市」 31.204.22.88
+  - US-静态285🇺🇸「纽约市」 178.171.50.62
+  - US-静态286🇺🇸「纽约市」 109.203.191.66
+  - US-静态287🇺🇸「丹佛」 213.109.188.3
+  - US-静态288🇺🇸「纽约市」 158.46.222.69
+  - US-静态289🇺🇸「达拉斯」 72.56.177.239
+  - US-静态290🇺🇸「Ashburn」 31.204.14.6
+  - US-静态291🇺🇸「纽约市」 158.46.209.56
+  - US-静态292🇺🇸「达拉斯」 178.171.1.104
+  - US-静态293🇺🇸「多拉」 91.108.204.172
+  - US-静态294🇺🇸「纽约市」 31.204.25.167
+  - US-静态295🇺🇸「达拉斯」 178.171.12.231
+  - US-静态296🇺🇸「纽约市」 178.171.85.96
+  - US-静态297🇺🇸「多拉」 91.108.219.91
+  - US-静态298🇺🇸「斯普林菲尔德」 161.77.162.115
+  - US-静态299🇺🇸「纽约市」 31.204.17.153
+  - US-静态300🇺🇸「达拉斯」 176.100.138.134
+  - US-静态301🇺🇸「洛杉矶」 185.97.2.79
+  - US-静态302🇺🇸「纽约市」 31.204.19.152
+  - US-静态303🇺🇸「盐湖城」 95.135.22.146
+  - US-静态304🇺🇸「纽约市」 158.46.131.47
+  - US-静态305🇺🇸「达拉斯」 72.56.170.31
+  - US-静态306🇺🇸「纽约市」 158.46.221.161
+  - US-静态307🇺🇸「迈阿密」 213.109.190.25
+  - US-静态308🇺🇸「达拉斯」 72.56.169.12
+  - US-静态309🇺🇸「纽约市」 178.171.61.0
+  - SG-静态310🇸🇬「新加坡」 178.171.101.129
+  - US-静态311🇺🇸「Ashburn」 31.204.8.36
+  - US-静态312🇺🇸「斯普林菲尔德」 161.77.139.141
+  - US-静态313🇺🇸「纽约市」 31.204.24.199
+  - US-静态314🇺🇸「华盛顿特区」 176.100.137.249
+  - US-静态315🇺🇸「盐湖城」 92.112.17.86
+  - US-静态316🇺🇸「洛杉矶」 185.97.2.223
+  - US-静态317🇺🇸「纽约市」 158.46.217.245
+  - SG-静态318🇸🇬「新加坡」 96.126.154.158
+  - SG-静态319🇸🇬「新加坡」 212.68.188.45
+  - SG-静态320🇸🇬「新加坡」 96.126.152.129
+  - SG-静态321🇸🇬「新加坡」 96.126.154.153
+  - SG-静态322🇸🇬「新加坡」 96.126.153.119
+  - SG-静态323🇸🇬「新加坡」 96.126.152.20
+  - US-静态324🇺🇸「旧金山」 64.49.184.110
+  - US-静态325🇺🇸「盐湖城」 95.135.33.243
+  - JP-静态326🇯🇵「东京」 133.169.3.135
+  - US-静态327🇺🇸「洛杉矶」 173.213.99.167
+  - 动态-静态328🌐「Oxylabs动态出口」 disp.oxylabs.io
+  - 动态-静态329🌐「Oxylabs动态出口」 isp.oxylabs.io
+  - 👉第二步·再选落地（挑一个IP）
+rules:
+- DOMAIN,ai01.teleapi.top,DIRECT
+- DOMAIN-SUFFIX,google.com,前置-机场
+- DOMAIN-SUFFIX,googleapis.com,前置-机场
+- DOMAIN-SUFFIX,gstatic.com,前置-机场
+- DOMAIN-SUFFIX,googleusercontent.com,前置-机场
+- DOMAIN-SUFFIX,google.com.hk,前置-机场
+- DOMAIN-SUFFIX,google.co.jp,前置-机场
+- DOMAIN-SUFFIX,google.com.tw,前置-机场
+- DOMAIN-SUFFIX,google.com.sg,前置-机场
+- DOMAIN-SUFFIX,google.co.uk,前置-机场
+- DOMAIN-SUFFIX,youtube.com,前置-机场
+- DOMAIN-SUFFIX,youtu.be,前置-机场
+- DOMAIN-SUFFIX,youtube-nocookie.com,前置-机场
+- DOMAIN-SUFFIX,googlevideo.com,前置-机场
+- DOMAIN-SUFFIX,ytimg.com,前置-机场
+- DOMAIN-SUFFIX,ggpht.com,前置-机场
+- DOMAIN-SUFFIX,x.com,前置-机场
+- DOMAIN-SUFFIX,twitter.com,前置-机场
+- DOMAIN-SUFFIX,twimg.com,前置-机场
+- DOMAIN-SUFFIX,t.co,前置-机场
+- DOMAIN-SUFFIX,netflix.com,前置-机场
+- DOMAIN-SUFFIX,netflix.net,前置-机场
+- DOMAIN-SUFFIX,nflxvideo.net,前置-机场
+- DOMAIN-SUFFIX,nflximg.net,前置-机场
+- DOMAIN-SUFFIX,nflxext.com,前置-机场
+- DOMAIN-SUFFIX,spotify.com,前置-机场
+- DOMAIN-SUFFIX,spotifycdn.com,前置-机场
+- DOMAIN-SUFFIX,scdn.co,前置-机场
+- DOMAIN-SUFFIX,facebook.com,前置-机场
+- DOMAIN-SUFFIX,fbcdn.net,前置-机场
+- DOMAIN-SUFFIX,fbsbx.com,前置-机场
+- DOMAIN-SUFFIX,instagram.com,前置-机场
+- DOMAIN-SUFFIX,cdninstagram.com,前置-机场
+- DOMAIN-SUFFIX,telegram.org,前置-机场
+- DOMAIN-SUFFIX,t.me,前置-机场
+- DOMAIN-SUFFIX,github.com,前置-机场
+- DOMAIN-SUFFIX,githubusercontent.com,前置-机场
+- DOMAIN-SUFFIX,githubassets.com,前置-机场
+- DOMAIN-SUFFIX,github.io,前置-机场
+- DOMAIN-SUFFIX,github.dev,前置-机场
+- DOMAIN-SUFFIX,ghcr.io,前置-机场
+- DOMAIN-SUFFIX,live.com,前置-机场
+- DOMAIN-SUFFIX,microsoft.com,前置-机场
+- DOMAIN-SUFFIX,microsoftonline.com,前置-机场
+- DOMAIN-SUFFIX,outlook.com,前置-机场
+- DOMAIN-SUFFIX,hotmail.com,前置-机场
+- DOMAIN-SUFFIX,office.com,前置-机场
+- DOMAIN-SUFFIX,office365.com,前置-机场
+- DOMAIN-SUFFIX,msauth.net,前置-机场
+- DOMAIN-SUFFIX,msftauth.net,前置-机场
+- DOMAIN-SUFFIX,windows.net,前置-机场
+- DOMAIN-SUFFIX,nodebuf.com,落地-US-ISP
+- GEOSITE,private,DIRECT
+- GEOIP,LAN,DIRECT,no-resolve
+- GEOSITE,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,落地-US-ISP
