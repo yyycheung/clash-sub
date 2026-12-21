@@ -2442,6 +2442,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 🆓无敌前置-前置-38
+  port: 443
+  server: 134.65.17.77
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: 🆓无敌前置-前置-19
   port: 443
   server: 62.90.77.30
@@ -2499,15 +2506,6 @@ proxies:
   tls: true
   sni: 51.15.185.53
   skip-cert-verify: true
-- name: 🆓无敌前置-前置-14
-  password: None
-  port: 8081
-  server: 31.32.19.111
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-  udp: true
 - name: 🆓无敌前置-前置-06
   type: http
   server: 213.109.163.119
@@ -2515,140 +2513,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: 🆓无敌前置-前置-08
-  type: http
-  server: 82.64.255.151
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: 🆓公益-🇨🇦[www.v2nodes.com] ss-CA-#2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.99
-  type: ss
-- cipher: aes-256-gcm
-  name: 🆓公益-🇨🇦CA_1|1.4MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.117
-  type: ss
-  udp: true
-- type: vless
-  server: 173.232.182.115
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  servername: cloudflare.com
-  name: 🆓wzm-[246ms] 美国_得克萨斯州_04
-- type: vmess
-  server: 173.232.182.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: 🆓wzm-[248ms] 美国_得克萨斯州_03
-- cipher: aes-256-gcm
-  name: 🆓wzm-[296ms] shadowsocks-217864#2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 76.9.109.72
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🆓wzm-[296ms] vless-2176786329
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 76.9.109.79
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- type: ss
-  name: 🆓wzm-[299ms] 乌克兰(mibei77.com 米贝
-  server: 178.93.212.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- alterId: 0
-  cipher: auto
-  name: 🆓wzm-[300ms] vmess-2194973262
-  network: tcp
+- name: 🆓sun-🇺🇸 美国 | USA 5
+  server: 40.27.216.35
   port: 1270
-  server: 173.232.182.62
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- type: vless
-  name: 🆓wzm-[303ms] US美国(mibei77.com 米
-  server: 173.232.182.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  sni: cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- type: vmess
-  name: 🆓wzm-[307ms] US美国(mibei77.com 米
-  server: 76.9.109.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🆓wzm-[307ms] 🇺🇸US_1662|1.4MB/s|
   alterId: 0
   cipher: auto
-  network: tcp
-  port: 1270
-  server: 76.9.109.26
-  skip-cert-verify: false
   tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  packet-encoding: xudp
+  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🆓sun-🇺🇸 美国 | USA 11
-  server: 40.27.216.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🆓sun-🇺🇸 美国 | USA 8
-  server: 185.155.103.8
+- name: 🆓sun-🇺🇸 美国 | USA 10
+  server: 173.232.182.53
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -2658,12 +2534,26 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🆓sun-🇺🇸 美国 | USA 7
-  server: 76.9.109.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🆓sun-🇨🇦 加拿大 | CAN
+  server: 178.93.212.215
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🆓sun-🇩🇪 德国 | DEU 6
+  server: 151.242.31.134
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 前置-04
   type: http
   server: 159.69.94.125
@@ -2827,6 +2717,7 @@ proxy-groups:
   - 🇮🇹 066  | ⬇️ 1MB/s
   - 🇮🇹 067  | ⬇️ 2MB/s
   - 🆓无敌前置-前置-09
+  - 🆓无敌前置-前置-38
   - 🆓无敌前置-前置-19
   - 🆓无敌前置-前置-35
   - 🆓无敌前置-前置-27
@@ -2835,23 +2726,11 @@ proxy-groups:
   - 🆓无敌前置-前置-04
   - 🆓无敌前置-前置-11
   - 🆓无敌前置-前置-12
-  - 🆓无敌前置-前置-14
   - 🆓无敌前置-前置-06
-  - 🆓无敌前置-前置-08
-  - 🆓公益-🇨🇦[www.v2nodes.com] ss-CA-#2
-  - 🆓公益-🇨🇦CA_1|1.4MB/s
-  - 🆓wzm-[246ms] 美国_得克萨斯州_04
-  - 🆓wzm-[248ms] 美国_得克萨斯州_03
-  - 🆓wzm-[296ms] shadowsocks-217864#2
-  - 🆓wzm-[296ms] vless-2176786329
-  - 🆓wzm-[299ms] 乌克兰(mibei77.com 米贝
-  - 🆓wzm-[300ms] vmess-2194973262
-  - 🆓wzm-[303ms] US美国(mibei77.com 米
-  - 🆓wzm-[307ms] US美国(mibei77.com 米
-  - 🆓wzm-[307ms] 🇺🇸US_1662|1.4MB/s|
-  - 🆓sun-🇺🇸 美国 | USA 11
-  - 🆓sun-🇺🇸 美国 | USA 8
-  - 🆓sun-🇺🇸 美国 | USA 7
+  - 🆓sun-🇺🇸 美国 | USA 5
+  - 🆓sun-🇺🇸 美国 | USA 10
+  - 🆓sun-🇨🇦 加拿大 | CAN
+  - 🆓sun-🇩🇪 德国 | DEU 6
   - 前置-04
   - 前置-11
   - 前置-12
