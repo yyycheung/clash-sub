@@ -2435,23 +2435,15 @@ proxies:
   username: isp_cc91a649
   password: =4wl_b4fYkLG
   dialer-proxy: 前置-机场
-- name: 🆓无敌前置-前置-09
-  port: 443
-  server: 142.44.210.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
+- name: 🆓无敌前置-前置-17
+  password: sZnD8GTz
+  port: 42000
+  server: 144.225.47.68
+  type: socks5
+  username: DJy1T0dt
 - name: 🆓无敌前置-前置-19
   port: 443
   server: 62.90.77.30
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓无敌前置-前置-34
-  port: 443
-  server: 103.86.116.118
   skip-cert-verify: true
   tls: true
   type: http
@@ -2462,6 +2454,13 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
+- name: 🆓无敌前置-前置-22
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.8
+  type: socks5
+  username: Tek2x6av
   udp: true
 - name: 🆓无敌前置-前置-27
   password: RRWtX6XP
@@ -2506,733 +2505,75 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- alpn:
-  - h3
-  congestion-controller: bbr
-  disable-sni: false
-  name: 🆓无敌前置-前置-33
-  password: alvin9999.com
-  port: 33556
-  reduce-rtt: false
-  server: 198.247.70.193
+- name: '🆓公益-🇧🇷 巴西 | BRA #1'
+  password: 3d450416-477c-4bbe-b161-8c21da04b9e4
+  port: 55619
+  server: 152.175.12.244
   skip-cert-verify: true
-  sni: quick2.634570.xyz
-  type: tuic
-  udp-relay-mode: native
-  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-- name: 🆓公益-🇸🇬[www.v2nodes.com] vless-
-  network: ws
-  port: 2052
-  server: 104.18.109.147
-  tls: false
-  type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
-- name: 🆓公益-🇸🇬[www.v2nodes.com] vless-#2
-  network: ws
-  port: 8080
-  server: 104.26.13.31
-  servername: ip.sb
-  tls: false
-  type: vless
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  ws-opts:
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-    path: /
-- name: 🆓公益-🇬🇧[www.v2nodes.com] vless-
-  port: 4443
-  server: 57.129.131.200
-  tls: false
-  type: vless
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- name: 🆓公益-🇰🇷[www.v2nodes.com] vless-
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    path: /
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-  name: 🆓公益-🇸🇪[www.v2nodes.com] vless-
-  network: grpc
-  port: 48115
-  server: 138.124.86.230
-  servername: 138-124-86-230.sslip.io
-  tls: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: 🆓公益-🇹🇭[www.v2nodes.com] vless-
-  network: ws
-  port: 80
-  server: aisplay.ais.co.th
-  servername: aisplay.ais.co.th
-  tls: false
-  type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  ws-opts:
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-    path: /put
-- name: 🆓公益-🇻🇳[www.v2nodes.com] vless-
-  port: 2086
-  server: 150.95.109.109
-  tls: false
-  type: vless
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-- cipher: chacha20-ietf-poly1305
-  name: 🆓公益-🇦🇹[www.v2nodes.com] ss-AT-
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  port: 8388
-  server: 152.53.1.57
-  type: ss
-- cipher: aes-256-gcm
-  name: 🆓公益-🇦🇹[www.v2nodes.com] ss-AT-#2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.110.60.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 🆓公益-🇧🇪[www.v2nodes.com] ss-BE-
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 188.191.111.39
-  type: ss
-- cipher: aes-256-gcm
-  name: 🆓公益-🇨🇦[www.v2nodes.com] ss-CA-
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.18
-  type: ss
-- cipher: aes-256-gcm
-  name: 🆓公益-🇨🇦[www.v2nodes.com] ss-CA-#4
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.162
-  type: ss
-- name: 🆓wzm-[112ms] 🇺🇸US_464|2.0MB/s|A
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.68.134.29
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🆓wzm-[121ms] shadowsocks-217864
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.182.162
-  type: ss
-  udp: true
-- name: 🆓wzm-[129ms] 🇺🇸US_394|1.5MB/s|A
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.62.69
-  type: ss
-  udp: true
-- name: 🆓wzm-[140ms] 🇺🇸US_719|1.6MB/s|F
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 68.67.199.81
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🆓wzm-[143ms] shadowsocks-217864
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.182.54
-  type: ss
-  udp: true
-- name: 🆓wzm-[146ms] 🇺🇸US_699|1.6MB/s|F
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 68.67.199.126
-  type: ss
-  udp: true
-- name: 🆓wzm-[150ms] 🇺🇸US_1456|1.6MB/s|
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 68.67.199.144
-  type: ss
-  udp: true
-- name: 🆓wzm-[208ms] 🇺🇸US_1086|1.5MB/s|
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.36.217
-  type: ss
-  udp: true
-- name: 🆓wzm-[210ms] 🇺🇸US_1212|3.1MB/s|
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.110.53.42
-  type: ss
+  sni: www.biliimg.com
+  type: trojan
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🆓wzm-[211ms] vmess-2186979468
-  network: tcp
-  port: 11371
-  server: 173.232.182.60
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🆓wzm-[211ms] 🇺🇸US_1599|1.8MB/s|
-  alterId: 0
-  cipher: auto
-  network: tcp
+  name: 🆓公益-🇩🇪 德国 | DEU 3
   port: 1270
-  server: 173.232.182.143
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  packet-encoding: xudp
+  server: 82.153.62.162
   servername: xmfhlpy.com
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🆓wzm-[212ms] vless-2192590947
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.206.70
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🆓wzm-[212ms] vless-2192171175
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.192.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🆓wzm-[214ms] vless-2181972892
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 68.67.199.196
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🆓wzm-[216ms] 🇺🇸US_488|1.3MB/s|A
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 68.67.199.234
-  type: ss
-  udp: true
-- name: 🆓wzm-[216ms] 🇺🇸US_1028|2.0MB/s|
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.102.31.178
-  type: ss
-  udp: true
-- type: vless
-  name: 🆓wzm-[233ms] US美国(mibei77.com 米#2
-  server: 173.232.182.61
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  sni: cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: 🆓wzm-[235ms] shadowsocks-217864
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.86.135.183
-  type: ss
-  udp: true
-- name: 🆓wzm-[236ms] 🇺🇸US_662|1.8MB/s|F
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.249.164.45
-  type: ss
-  udp: true
-- name: 🆓wzm-[237ms] 🇺🇸US_521|1.3MB/s|A
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.83.114.98
-  type: ss
-  udp: true
-- name: 🆓wzm-[237ms] 🇺🇸US_236|1.5MB/s|B
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.215.132.9
-  type: ss
-  udp: true
-- name: 🆓wzm-[238ms] 🇺🇸US_705|1.5MB/s|F
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.121.43.206
-  type: ss
-  udp: true
-- name: 🆓wzm-[239ms] 🇺🇸US_254|15.0MB/s|
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 107.151.182.253
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🆓wzm-[240ms] vless-2188048404
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.52
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 🆓wzm-[242ms] vmess-2178648841
-  network: tcp
-  port: 11371
-  server: 173.232.182.96
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🆓wzm-[245ms] 🇺🇸US_588|1.3MB/s|A
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.121.171
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🆓wzm-[245ms] shadowsocks-217674
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.36.163
-  type: ss
-  udp: true
-- type: vless
-  name: 🆓wzm-[297ms] US美国(mibei77.com 米
-  server: 173.232.182.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  sni: cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: 🆓wzm-[297ms] shadowsocks-195719
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 216.106.178.169
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🆓wzm-[298ms] shadowsocks-218517
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.102.31.114
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🆓wzm-[298ms] shadowsocks-217948
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.128.66.21
-  type: ss
-  udp: true
-- type: vmess
-  name: 🆓wzm-[298ms] US美国(mibei77.com 米
-  server: 173.232.182.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🆓wzm-[298ms] 🇺🇸US_1621|1.2MB/s|
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 157.254.251.18
-  type: ss
-  udp: true
-- name: 🆓wzm-[298ms] 🇺🇸US_1545|2.9MB/s|
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.86.49.18
-  type: ss
-  udp: true
-- name: 🆓wzm-[299ms] 🇺🇸US_1090|553KB/s|
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 162.251.60.93
-  type: ss
-  udp: true
-- name: 🆓wzm-[300ms] 🇺🇸US_1250|2.7MB/s|
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.110.54.178
-  type: ss
-  udp: true
-- name: 🆓wzm-[301ms] 🇺🇸US_86|1.2MB/s|A0
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.107.19
-  type: ss
-  udp: true
-- name: 🆓wzm-[301ms] 🇺🇸US_817|1.3MB/s|A
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 162.251.60.31
-  type: ss
-  udp: true
-- name: 🆓wzm-[302ms] 🇺🇸US_1225|1.3MB/s|
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 162.251.60.25
-  type: ss
-  udp: true
-- name: 🆓wzm-[302ms] 🇺🇸US_1434|5.1MB/s|
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 45.43.206.170
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🆓wzm-[302ms] 🇺🇸US_1242|1.1MB/s|
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.48.98
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🆓wzm-[302ms] vmess-2190871943
-  network: tcp
-  port: 1270
-  server: 45.43.192.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🆓wzm-[303ms] 🇺🇸US_601|1.8MB/s|A
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.62.4
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🆓wzm-[303ms] vmess-2184803337
-  network: tcp
-  port: 11371
-  server: 173.249.164.15
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🆓wzm-[304ms] 🇺🇸US_1056|1.2MB/s|
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.61
-  type: ss
-  udp: true
-- name: 🆓wzm-[304ms] 🇺🇸US_727|1.5MB/s|F
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 68.67.199.216
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🆓wzm-[304ms] shadowsocks-220178
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 162.251.61.63
-  type: ss
-  udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🆓wzm-[305ms] vless-2192590972
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.142
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 🆓wzm-[305ms] vmess-2174728783
-  network: raw
-  port: 1270
-  server: 45.43.206.35
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🆓wzm-[305ms] 🇺🇸US_1031|1.1MB/s|
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.100.228
-  type: ss
-  udp: true
-- name: 🆓wzm-[306ms] 🇺🇸US_1689|1.0MB/s|
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 169.197.140.234
-  type: ss
-  udp: true
-- name: 🆓wzm-[307ms] 🇺🇸US_312|1.9MB/s|C
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 92.113.194.9
-  type: ss
-  udp: true
-- name: 🆓sun-🇺🇸 美国 | USA 4
-  server: 45.43.192.6
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🆓sun-🇺🇸 美国 | USA 10
-  server: 45.43.206.98
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
   tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+  type: vmess
   udp: true
-- name: 🆓sun-🇺🇸 美国 | USA 12
-  server: 76.9.109.51
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇩🇪 德国 | DEU 9
   port: 11371
+  server: 64.204.147.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
+- alterId: 0
   cipher: auto
-  tls: true
-  skip-cert-verify: true
+  name: 🆓公益-🇩🇪 德国 | DEU 10
+  port: 1270
+  server: 151.242.31.143
   servername: xmfhlpy.com
-- name: 🆓sun-🇺🇸 美国 | USA 2
-  server: 68.67.199.187
-  port: 52014
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇺🇸 美国 | USA 5
+  port: 11371
+  server: 176.116.34.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🆓sun-🇳🇱 荷兰 | NLD
+  server: foriran.captain-na.com
+  port: 49448
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
   tls: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: 🆓sun-🇨🇦 加拿大 | CAN 2
-  server: 178.93.212.198
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🆓sun-❓未知丨yoyapai.com (62)
-  server: 172.67.74.177
-  port: 2083
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-  udp: true
-  tls: true
-  servername: edge.yzkvm.top
-  sni: edge.yzkvm.top
-  skip-cert-verify: false
+    public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY
+    short-id: 896ca4
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /
     headers:
-      Host: edge.yzkvm.top
-- name: 🆓sun-🇩🇪 德国 | DEU 2
-  server: 151.242.31.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🆓sun-🇬🇧 英国 | GBR 4
-  server: 82.110.49.15
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- type: vless
-  name: 🆓sun-🇨🇦CA加拿大丨yoyapai.com (9)
-  server: 104.21.70.21
-  port: 8080
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  udp: true
-  tls: false
-  servername: xstack.mahanfixe.workers.dev
-  sni: xstack.mahanfixe.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /xiron
-    headers:
-      Host: xstack.mahanfixe.workers.dev
-- name: 🆓sun-🇩🇪 德国 | DEU 7
-  server: 151.242.31.96
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🆓sun-🇵🇹 葡萄牙 | PRT
-  server: 185.222.203.7
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: 🆓sun-🇧🇪 比利时 | BEL 2
-  server: 82.152.192.94
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🆓sun-🇨🇦 加拿大 | CAN
-  server: 178.93.212.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🆓sun-🇧🇬 保加利亚 | BGR
-  server: 82.22.99.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🆓sun-🇪🇪 爱沙尼亚 | EST
-  server: 158.173.197.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      Host:
+      - www.cloudflare.com
   udp: true
 - name: 前置-04
   type: http
@@ -3396,96 +2737,22 @@ proxy-groups:
   - 🇮🇹 060  | ⬇️ 413KB/s
   - 🇮🇹 066  | ⬇️ 1MB/s
   - 🇮🇹 067  | ⬇️ 2MB/s
-  - 🆓无敌前置-前置-09
+  - 🆓无敌前置-前置-17
   - 🆓无敌前置-前置-19
-  - 🆓无敌前置-前置-34
   - 🆓无敌前置-前置-35
+  - 🆓无敌前置-前置-22
   - 🆓无敌前置-前置-27
   - 🆓无敌前置-前置-32
   - 🆓无敌前置-前置-40
   - 🆓无敌前置-前置-04
   - 🆓无敌前置-前置-12
   - 🆓无敌前置-前置-06
-  - 🆓无敌前置-前置-33
-  - 🆓公益-🇸🇬[www.v2nodes.com] vless-
-  - 🆓公益-🇸🇬[www.v2nodes.com] vless-#2
-  - 🆓公益-🇬🇧[www.v2nodes.com] vless-
-  - 🆓公益-🇰🇷[www.v2nodes.com] vless-
-  - 🆓公益-🇸🇪[www.v2nodes.com] vless-
-  - 🆓公益-🇹🇭[www.v2nodes.com] vless-
-  - 🆓公益-🇻🇳[www.v2nodes.com] vless-
-  - 🆓公益-🇦🇹[www.v2nodes.com] ss-AT-
-  - 🆓公益-🇦🇹[www.v2nodes.com] ss-AT-#2
-  - 🆓公益-🇧🇪[www.v2nodes.com] ss-BE-
-  - 🆓公益-🇨🇦[www.v2nodes.com] ss-CA-
-  - 🆓公益-🇨🇦[www.v2nodes.com] ss-CA-#4
-  - 🆓wzm-[112ms] 🇺🇸US_464|2.0MB/s|A
-  - 🆓wzm-[121ms] shadowsocks-217864
-  - 🆓wzm-[129ms] 🇺🇸US_394|1.5MB/s|A
-  - 🆓wzm-[140ms] 🇺🇸US_719|1.6MB/s|F
-  - 🆓wzm-[143ms] shadowsocks-217864
-  - 🆓wzm-[146ms] 🇺🇸US_699|1.6MB/s|F
-  - 🆓wzm-[150ms] 🇺🇸US_1456|1.6MB/s|
-  - 🆓wzm-[208ms] 🇺🇸US_1086|1.5MB/s|
-  - 🆓wzm-[210ms] 🇺🇸US_1212|3.1MB/s|
-  - 🆓wzm-[211ms] vmess-2186979468
-  - 🆓wzm-[211ms] 🇺🇸US_1599|1.8MB/s|
-  - 🆓wzm-[212ms] vless-2192590947
-  - 🆓wzm-[212ms] vless-2192171175
-  - 🆓wzm-[214ms] vless-2181972892
-  - 🆓wzm-[216ms] 🇺🇸US_488|1.3MB/s|A
-  - 🆓wzm-[216ms] 🇺🇸US_1028|2.0MB/s|
-  - 🆓wzm-[233ms] US美国(mibei77.com 米#2
-  - 🆓wzm-[235ms] shadowsocks-217864
-  - 🆓wzm-[236ms] 🇺🇸US_662|1.8MB/s|F
-  - 🆓wzm-[237ms] 🇺🇸US_521|1.3MB/s|A
-  - 🆓wzm-[237ms] 🇺🇸US_236|1.5MB/s|B
-  - 🆓wzm-[238ms] 🇺🇸US_705|1.5MB/s|F
-  - 🆓wzm-[239ms] 🇺🇸US_254|15.0MB/s|
-  - 🆓wzm-[240ms] vless-2188048404
-  - 🆓wzm-[242ms] vmess-2178648841
-  - 🆓wzm-[245ms] 🇺🇸US_588|1.3MB/s|A
-  - 🆓wzm-[245ms] shadowsocks-217674
-  - 🆓wzm-[297ms] US美国(mibei77.com 米
-  - 🆓wzm-[297ms] shadowsocks-195719
-  - 🆓wzm-[298ms] shadowsocks-218517
-  - 🆓wzm-[298ms] shadowsocks-217948
-  - 🆓wzm-[298ms] US美国(mibei77.com 米
-  - 🆓wzm-[298ms] 🇺🇸US_1621|1.2MB/s|
-  - 🆓wzm-[298ms] 🇺🇸US_1545|2.9MB/s|
-  - 🆓wzm-[299ms] 🇺🇸US_1090|553KB/s|
-  - 🆓wzm-[300ms] 🇺🇸US_1250|2.7MB/s|
-  - 🆓wzm-[301ms] 🇺🇸US_86|1.2MB/s|A0
-  - 🆓wzm-[301ms] 🇺🇸US_817|1.3MB/s|A
-  - 🆓wzm-[302ms] 🇺🇸US_1225|1.3MB/s|
-  - 🆓wzm-[302ms] 🇺🇸US_1434|5.1MB/s|
-  - 🆓wzm-[302ms] 🇺🇸US_1242|1.1MB/s|
-  - 🆓wzm-[302ms] vmess-2190871943
-  - 🆓wzm-[303ms] 🇺🇸US_601|1.8MB/s|A
-  - 🆓wzm-[303ms] vmess-2184803337
-  - 🆓wzm-[304ms] 🇺🇸US_1056|1.2MB/s|
-  - 🆓wzm-[304ms] 🇺🇸US_727|1.5MB/s|F
-  - 🆓wzm-[304ms] shadowsocks-220178
-  - 🆓wzm-[305ms] vless-2192590972
-  - 🆓wzm-[305ms] vmess-2174728783
-  - 🆓wzm-[305ms] 🇺🇸US_1031|1.1MB/s|
-  - 🆓wzm-[306ms] 🇺🇸US_1689|1.0MB/s|
-  - 🆓wzm-[307ms] 🇺🇸US_312|1.9MB/s|C
-  - 🆓sun-🇺🇸 美国 | USA 4
-  - 🆓sun-🇺🇸 美国 | USA 10
-  - 🆓sun-🇺🇸 美国 | USA 12
-  - 🆓sun-🇺🇸 美国 | USA 2
-  - 🆓sun-🇨🇦 加拿大 | CAN 2
-  - 🆓sun-❓未知丨yoyapai.com (62)
-  - 🆓sun-🇩🇪 德国 | DEU 2
-  - 🆓sun-🇬🇧 英国 | GBR 4
-  - 🆓sun-🇨🇦CA加拿大丨yoyapai.com (9)
-  - 🆓sun-🇩🇪 德国 | DEU 7
-  - 🆓sun-🇵🇹 葡萄牙 | PRT
-  - 🆓sun-🇧🇪 比利时 | BEL 2
-  - 🆓sun-🇨🇦 加拿大 | CAN
-  - 🆓sun-🇧🇬 保加利亚 | BGR
-  - 🆓sun-🇪🇪 爱沙尼亚 | EST
+  - '🆓公益-🇧🇷 巴西 | BRA #1'
+  - 🆓公益-🇩🇪 德国 | DEU 3
+  - 🆓公益-🇩🇪 德国 | DEU 9
+  - 🆓公益-🇩🇪 德国 | DEU 10
+  - 🆓公益-🇺🇸 美国 | USA 5
+  - 🆓sun-🇳🇱 荷兰 | NLD
   - 前置-04
   - 前置-11
   - 前置-12
