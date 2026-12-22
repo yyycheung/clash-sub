@@ -2435,15 +2435,9 @@ proxies:
   username: isp_cc91a649
   password: =4wl_b4fYkLG
   dialer-proxy: 前置-机场
-- name: 🆓无敌前置-前置-17
-  password: sZnD8GTz
-  port: 42000
-  server: 144.225.47.68
-  type: socks5
-  username: DJy1T0dt
-- name: 🆓无敌前置-前置-19
+- name: 🆓无敌前置-前置-09
   port: 443
-  server: 62.90.77.30
+  server: 142.44.210.129
   skip-cert-verify: true
   tls: true
   type: http
@@ -2454,13 +2448,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: 🆓无敌前置-前置-22
-  password: DJy1T0dt
-  port: 42000
-  server: 144.225.47.8
-  type: socks5
-  username: Tek2x6av
   udp: true
 - name: 🆓无敌前置-前置-27
   password: RRWtX6XP
@@ -2498,6 +2485,15 @@ proxies:
   tls: true
   sni: 51.15.185.53
   skip-cert-verify: true
+- name: 🆓无敌前置-前置-14
+  password: None
+  port: 8081
+  server: 31.32.19.111
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
 - name: 🆓无敌前置-前置-06
   type: http
   server: 213.109.163.119
@@ -2505,6 +2501,50 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: 🆓公益-US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓公益-🇹🇭TH_1|1.5MB/s
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.140
+  type: socks5
+  username: ks878449260d
+- name: 🆓公益-🇹🇭TH_2|1.6MB/s
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: 42000
+  server: 103.14.164.30
+  type: socks5
+  username: route164JIa2CBPxfy
+- name: 🆓公益-🇯🇵JP_2|1.6MB/s
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
+  username: paZFN3JA
+- name: 🆓公益-🇲🇽MX_3|3.0MB/s
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.87
+  type: socks5
+  username: UBXich0K
+- name: 🆓公益-🇯🇵JP_3|2.0MB/s
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  type: socks5
+  username: paZFN3JA
+- name: 🆓公益-🇯🇵JP_4|4.2MB/s
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  username: tB4vN7qP
 - name: '🆓公益-🇧🇷 巴西 | BRA #1'
   password: 3d450416-477c-4bbe-b161-8c21da04b9e4
   port: 55619
@@ -2513,67 +2553,136 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🆓公益-🇩🇪 德国 | DEU 3
-  port: 1270
-  server: 82.153.62.162
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🆓公益-🇩🇪 德国 | DEU 9
-  port: 11371
-  server: 64.204.147.42
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🆓公益-🇩🇪 德国 | DEU 10
-  port: 1270
-  server: 151.242.31.143
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🆓公益-🇺🇸 美国 | USA 5
-  port: 11371
-  server: 176.116.34.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🆓sun-🇳🇱 荷兰 | NLD
-  server: foriran.captain-na.com
-  port: 49448
+- name: 🆓公益-🇨🇦 加拿大 | CAN 3
+  server: 178.93.212.169
+  port: 52014
   type: vless
-  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY
-    short-id: 896ca4
-  servername: www.cloudflare.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: 🆓公益-🇨🇳 CN_34
+  server: 87191.sdwan.digitaldashcloud.com
+  port: 50175
+  type: vless
+  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: v1uQwWk-IO_5A4jLeLv1wTEFjxtq8UVZc2uRj58To3U
+    short-id: 39f91686f6377b
+  servername: api.adidas.com
   client-fingerprint: chrome
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /
-    headers:
-      Host:
-      - www.cloudflare.com
+  network: tcp
+  udp: true
+- name: 🆓公益-ProxyPool | 🇩🇪 德国 | DEU 3
+  server: leviko-de3481.shopingggg.ir
+  port: 443
+  type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  servername: anytype.io
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🆓公益-ProxyPool | 🇩🇪 德国 | DEU 4
+  server: 64.204.147.61
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: 🆓sun-🇩🇪 德国 | DEU 2
+  server: sclass-c2.catcat321.com
+  port: 20003
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: true
+  udp: true
+- name: 🆓sun-🇨🇦 加拿大 | CAN 2
+  server: 178.93.212.178
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: 🆓sun-🇧🇪 比利时 | BEL
+  server: 82.152.192.217
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🆓sun-🇵🇹 葡萄牙 | PRT
+  server: 185.222.203.17
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🆓sun-🇩🇪 德国 | DEU 3
+  server: 18.169.167.139
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 🆓sun-🇭🇷 HR_81
+  server: 82.47.142.17
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🆓sun-🇩🇪 德国 | DEU 8
+  server: 151.242.31.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
   udp: true
 - name: 前置-04
   type: http
@@ -2737,22 +2846,34 @@ proxy-groups:
   - 🇮🇹 060  | ⬇️ 413KB/s
   - 🇮🇹 066  | ⬇️ 1MB/s
   - 🇮🇹 067  | ⬇️ 2MB/s
-  - 🆓无敌前置-前置-17
-  - 🆓无敌前置-前置-19
+  - 🆓无敌前置-前置-09
   - 🆓无敌前置-前置-35
-  - 🆓无敌前置-前置-22
   - 🆓无敌前置-前置-27
   - 🆓无敌前置-前置-32
   - 🆓无敌前置-前置-40
   - 🆓无敌前置-前置-04
   - 🆓无敌前置-前置-12
+  - 🆓无敌前置-前置-14
   - 🆓无敌前置-前置-06
+  - 🆓公益-US_speednode_0027
+  - 🆓公益-🇹🇭TH_1|1.5MB/s
+  - 🆓公益-🇹🇭TH_2|1.6MB/s
+  - 🆓公益-🇯🇵JP_2|1.6MB/s
+  - 🆓公益-🇲🇽MX_3|3.0MB/s
+  - 🆓公益-🇯🇵JP_3|2.0MB/s
+  - 🆓公益-🇯🇵JP_4|4.2MB/s
   - '🆓公益-🇧🇷 巴西 | BRA #1'
-  - 🆓公益-🇩🇪 德国 | DEU 3
-  - 🆓公益-🇩🇪 德国 | DEU 9
-  - 🆓公益-🇩🇪 德国 | DEU 10
-  - 🆓公益-🇺🇸 美国 | USA 5
-  - 🆓sun-🇳🇱 荷兰 | NLD
+  - 🆓公益-🇨🇦 加拿大 | CAN 3
+  - 🆓公益-🇨🇳 CN_34
+  - 🆓公益-ProxyPool | 🇩🇪 德国 | DEU 3
+  - 🆓公益-ProxyPool | 🇩🇪 德国 | DEU 4
+  - 🆓sun-🇩🇪 德国 | DEU 2
+  - 🆓sun-🇨🇦 加拿大 | CAN 2
+  - 🆓sun-🇧🇪 比利时 | BEL
+  - 🆓sun-🇵🇹 葡萄牙 | PRT
+  - 🆓sun-🇩🇪 德国 | DEU 3
+  - 🆓sun-🇭🇷 HR_81
+  - 🆓sun-🇩🇪 德国 | DEU 8
   - 前置-04
   - 前置-11
   - 前置-12
