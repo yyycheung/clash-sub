@@ -2442,32 +2442,12 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🆓无敌前置-前置-17
-  password: sZnD8GTz
-  port: 42000
-  server: 144.225.47.68
-  type: socks5
-  username: DJy1T0dt
-- name: 🆓无敌前置-前置-19
-  port: 443
-  server: 62.90.77.30
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: 🆓无敌前置-前置-35
   port: 443
   server: 103.86.117.202
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: 🆓无敌前置-前置-22
-  password: DJy1T0dt
-  port: 42000
-  server: 144.225.47.8
-  type: socks5
-  username: Tek2x6av
   udp: true
 - name: 🆓无敌前置-前置-27
   password: RRWtX6XP
@@ -2498,37 +2478,583 @@ proxies:
   tls: true
   sni: 51.15.185.53
   skip-cert-verify: true
-- name: 🆓无敌前置-前置-06
-  type: http
-  server: 213.109.163.119
-  port: 443
-  udp: true
+- name: 🆓无敌前置-前置-02
+  server: 202.50.253.69
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
   skip-cert-verify: true
-- name: 前置-01
+  servername: xmfhlpy.com
+  udp: true
+- name: 🆓无敌前置-前置-05
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
   type: http
-  server: 193.233.75.115
+  udp: true
+- name: 🆓无敌前置-前置-07
+  server: 172.233.130.78
+  port: 20000
+  udp: true
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+- name: 🆓无敌前置-前置-08
+  server: 172.236.234.169
+  port: 20000
+  udp: true
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria2
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+- name: 🆓无敌前置-前置-13
+  type: trojan
+  server: aws-jp02v4.52pokemon66.cc
+  port: 443
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🆓无敌前置-前置-20
+  server: 42.200.231.128
   port: 443
   udp: true
+  skip-cert-verify: true
+  sni: www.78778m.cn
+  type: hysteria2
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+- name: 🆓无敌前置-前置-23
+  server: 103.3.63.156
+  port: 20000
+  udp: true
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+- name: 🆓无敌前置-前置-29
+  type: trojan
+  server: aws-sg02v4.52pokemon66.cc
+  port: 443
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🆓无敌前置-前置-30
+  type: vless
+  server: 52.195.15.197
+  port: 443
+  uuid: 187e8e04-ffac-4187-ad2c-1883122a89f1
+  udp: true
+  flow: xtls-rprx-vision
   tls: true
   skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.bing.com
+- name: '🆓公益-🇯🇵 日本 | JPN #1'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: 🆓公益-🇹🇼TW_1|2.7MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🆓公益-🇩🇪 德国 | DEU 8
+  port: 4443
+  server: 57.131.151.126
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
+- name: 🆓sun-🇧🇷 巴西 | BRA 5
+  server: 151.244.213.42
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🆓sun-🇳🇱 荷兰 | NLD
+  server: icook.hk
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+- name: 🆓sun-🇦🇹 奥地利 | AUT
+  server: 82.110.60.6
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🆓sun-🇧🇷 巴西 | BRA 2
+  server: 151.244.213.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🆓sun-🇩🇪 德国 | DEU 8
+  server: 64.204.147.53
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🆓sun-🇩🇪 德国 | DEU 11
+  server: 64.204.147.89
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🆓sun-🇧🇷 巴西 | BRA
+  server: hy1.kipfel.dev
+  port: 33000
+  type: hysteria2
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  auth: 21a94b87-449a-4542-8537-af5f97599d5b
+  sni: hy1.kipfel.dev
+  skip-cert-verify: true
+  udp: true
+- name: 🆓sun-🇩🇪 德国 | DEU 4
+  server: 64.204.147.69
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🆓sun-🇧🇷 巴西 | BRA 4
+  server: 151.244.213.24
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🆓sun-🇹🇭 泰国 | THA
+  server: hy0.kipfel.dev
+  port: 33000
+  type: hysteria2
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  auth: 21a94b87-449a-4542-8537-af5f97599d5b
+  sni: hy0.kipfel.dev
+  skip-cert-verify: true
+  udp: true
+- name: 🆓sun-🇱🇺 卢森堡 | LUX 2
+  server: 104.25.245.106
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+- name: 🆓sun-🇩🇪 德国 | DEU 12
+  server: 64.204.147.161
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 前置-02
+  server: 202.50.253.69
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 前置-05
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 前置-06
+  server: 172.236.234.169
+  port: 20000
+  udp: true
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria2
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+- name: 前置-07
+  server: 172.233.130.78
+  port: 20000
+  udp: true
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+- name: 前置-08
+  server: 172.236.234.169
+  port: 20000
+  udp: true
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria2
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+- name: 前置-09
+  server: 172.233.130.78
+  port: 20000
+  udp: true
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+- name: 前置-13
+  type: trojan
+  server: aws-jp02v4.52pokemon66.cc
+  port: 443
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 前置-14
+  type: trojan
+  server: aws-jp02v4.52pokemon66.cc
+  port: 443
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 前置-15
+  server: 42.200.231.121
+  port: 20000
+  udp: true
+  skip-cert-verify: true
+  sni: www.78778m.cn
+  type: hysteria2
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+- name: 前置-16
+  server: 42.200.231.128
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  sni: www.78778m.cn
+  type: hysteria2
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+- name: 前置-17
+  type: trojan
+  server: ptxlv601.131497.xyz
+  port: 54357
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+  udp: true
+  sni: www.lamer.com.hk
+  skip-cert-verify: true
+- name: 前置-18
+  type: trojan
+  server: ptxlv602.131497.xyz
+  port: 54357
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+  udp: true
+  sni: www.lamer.com.hk
+  skip-cert-verify: true
+- name: 前置-19
+  server: 42.200.231.121
+  port: 20000
+  udp: true
+  skip-cert-verify: true
+  sni: www.78778m.cn
+  type: hysteria2
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+- name: 前置-20
+  server: 42.200.231.128
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  sni: www.78778m.cn
+  type: hysteria2
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+- name: 前置-21
+  type: trojan
+  server: ptxlv601.131497.xyz
+  port: 54357
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+  udp: true
+  sni: www.lamer.com.hk
+  skip-cert-verify: true
+- name: 前置-22
+  type: trojan
+  server: ptxlv602.131497.xyz
+  port: 54357
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+  udp: true
+  sni: www.lamer.com.hk
+  skip-cert-verify: true
+- name: 前置-23
+  server: 103.3.63.156
+  port: 20000
+  udp: true
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+- name: 前置-24
+  type: trojan
+  server: ptxlv601.131497.xyz
+  port: 54258
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 前置-25
+  type: trojan
+  server: ptxlv602.131497.xyz
+  port: 54258
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 前置-26
+  server: 103.3.63.156
+  port: 20000
+  udp: true
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+- name: 前置-27
+  type: trojan
+  server: ptxlv601.131497.xyz
+  port: 54258
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 前置-28
+  type: trojan
+  server: ptxlv602.131497.xyz
+  port: 54258
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 前置-29
+  type: trojan
+  server: aws-sg02v4.52pokemon66.cc
+  port: 443
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 前置-30
+  type: vless
+  server: 52.195.15.197
+  port: 443
+  uuid: 187e8e04-ffac-4187-ad2c-1883122a89f1
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.bing.com
+- name: 前置-31
+  type: trojan
+  server: ptxlv601.131497.xyz
+  port: 54261
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 前置-32
+  type: trojan
+  server: ptxlv602.131497.xyz
+  port: 54261
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 前置-33
+  type: trojan
+  server: aws-sg02v4.52pokemon66.cc
+  port: 443
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 前置-34
+  type: vless
+  server: 52.195.15.197
+  port: 443
+  uuid: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.bing.com
+- name: 前置-35
+  type: trojan
+  server: ptxlv601.131497.xyz
+  port: 54261
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 前置-36
+  type: trojan
+  server: ptxlv602.131497.xyz
+  port: 54261
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 前置-37
+  type: trojan
+  server: 15.164.235.124
+  port: 443
+  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
+  udp: true
+  sni: m.sinsangmarket.kr
+  skip-cert-verify: true
+- name: 前置-38
+  type: trojan
+  server: 15.164.235.124
+  port: 443
+  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
+  udp: true
+  sni: m.sinsangmarket.kr
+  skip-cert-verify: true
+- name: 前置-39
+  type: vless
+  server: kraws.5560721.xyz
+  port: 20001
+  uuid: 81748d1f-b67f-432c-91f4-597f7b43c2c4
+  alterId: 0
+  cipher: auto
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  skip-cert-verify: false
+  servername: download-porter.hoyoverse.com
+  reality-opts:
+    public-key: bHXzvNVQgoTTrdIkAorLbml5xnMZ8i0411IzRP7PMng
+    short-id: 3e75e4b1ba14
+  client-fingerprint: ios
+  network: tcp
 profile:
   store-selected: true
 proxy-groups:
 - name: 前置-机场
   type: select
   proxies:
-  - 前置-01
   - 🆓无敌前置-前置-32
   - 🆓无敌前置-前置-35
   - 🆓无敌前置-前置-12
   - 🆓无敌前置-前置-27
   - 🆓无敌前置-前置-04
   - 🇮🇹 026  | ⬇️ 1MB/s
-  - 🆓无敌前置-前置-06
+  - 🆓sun-🇳🇱 荷兰 | NLD
   - 🆓无敌前置-前置-09
-  - 🆓无敌前置-前置-17
-  - 🆓无敌前置-前置-19
+  - 🆓无敌前置-前置-05
+  - 🆓无敌前置-前置-07
+  - 🆓无敌前置-前置-08
+  - 🆓无敌前置-前置-13
+  - 🆓无敌前置-前置-20
+  - 🆓无敌前置-前置-23
+  - 🆓无敌前置-前置-29
+  - 🆓无敌前置-前置-30
+  - '🆓公益-🇯🇵 日本 | JPN #1'
+  - 🆓公益-🇹🇼TW_1|2.7MB/s
+  - 🆓sun-🇧🇷 巴西 | BRA 5
+  - 🆓sun-🇦🇹 奥地利 | AUT
+  - 🆓sun-🇧🇷 巴西 | BRA 2
+  - 🆓sun-🇩🇪 德国 | DEU 11
+  - 🆓sun-🇧🇷 巴西 | BRA
+  - 🆓sun-🇩🇪 德国 | DEU 4
+  - 🆓sun-🇧🇷 巴西 | BRA 4
+  - 🆓sun-🇹🇭 泰国 | THA
+  - 🆓sun-🇱🇺 卢森堡 | LUX 2
+  - 🆓sun-🇩🇪 德国 | DEU 12
+  - 前置-05
+  - 前置-07
+  - 前置-18
+  - 前置-19
+  - 前置-20
+  - 前置-21
+  - 前置-22
+  - 前置-23
+  - 前置-25
+  - 前置-27
+  - 前置-29
+  - 前置-30
+  - 前置-32
+  - 前置-34
+  - 前置-35
+  - 前置-36
+  - 前置-37
+  - 前置-38
+  - 前置-39
+  - 🆓无敌前置-前置-02
+  - 前置-02
   - 🇮🇹 067  | ⬇️ 2MB/s
   - 🇮🇹 030  | ⬇️ 333KB/s
   - 🇮🇹 025  | ⬇️ 379KB/s
@@ -2538,9 +3064,23 @@ proxy-groups:
   - 🇮🇹 060  | ⬇️ 413KB/s
   - 🇮🇹 045  | ⬇️ 1KB/s
   - 🇮🇹 028  | ⬇️ 73KB/s
-  - 🆓无敌前置-前置-22
+  - 前置-31
+  - 前置-06
+  - 前置-17
+  - 前置-28
+  - 🆓公益-🇩🇪 德国 | DEU 8
+  - 🆓sun-🇩🇪 德国 | DEU 8
+  - 前置-09
+  - 前置-15
+  - 前置-24
+  - 前置-16
+  - 前置-08
+  - 前置-13
+  - 前置-14
+  - 前置-26
+  - 前置-33
   - 👉第一步·先选前置（挑绿的节点）
-  default: 前置-01
+  default: 🆓无敌前置-前置-32
 - name: 落地-US-ISP
   type: select
   proxies:
