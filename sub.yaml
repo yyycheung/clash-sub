@@ -2351,12 +2351,26 @@ proxies:
   server: 144.225.47.68
   type: socks5
   username: DJy1T0dt
+- name: 🆓无敌前置-前置-35
+  port: 443
+  server: 103.86.117.202
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: 🆓无敌前置-前置-22
   password: DJy1T0dt
   port: 42000
   server: 144.225.47.8
   type: socks5
   username: Tek2x6av
+  udp: true
+- name: 🆓无敌前置-前置-27
+  password: RRWtX6XP
+  port: 62000
+  server: 203.84.138.59
+  type: socks5
+  username: 9tcjLp2W
   udp: true
 - name: 🆓无敌前置-前置-32
   password: None
@@ -2380,13 +2394,6 @@ proxies:
   tls: true
   sni: 51.15.185.53
   skip-cert-verify: true
-- name: 🆓无敌前置-前置-06
-  type: http
-  server: 213.109.163.119
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
 - name: 🆓无敌前置-前置-02
   server: 202.50.253.69
   port: 11371
@@ -2398,34 +2405,196 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
+- name: 🆓无敌前置-前置-05
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓无敌前置-前置-03
+  server: 151.244.213.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🆓无敌前置-前置-07
+  server: 151.244.213.33
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🆓无敌前置-前置-14
+  server: 64.204.147.161
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 - cipher: aes-256-gcm
-  name: 🆓无敌前置-前置-14
+  name: '🆓公益-🇧🇷 巴西 | BRA #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.244.213.45
+  server: 151.244.213.9
   type: ss
   udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🆓公益-🇸🇬[www.v2nodes.com] vless-#6
-  network: ws
+- cipher: aes-256-gcm
+  name: 🆓公益-🏳[www.v2nodes.com] ss
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.244.213.27
+  type: ss
+- name: 🆓公益-🇯🇵JP_1|4.8MB/s
   port: 443
-  server: 104.18.37.154
-  servername: xx.jimobenpao.com
+  server: 18.182.134.122
+  skip-cert-verify: true
   tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
+  type: http
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇩🇪DE_2|1.2MB/s
+  port: 1270
+  server: 82.153.62.44
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇧🇷 巴西 | BRA 2
+  port: 11371
+  server: 151.244.213.51
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇧🇷 巴西 | BRA 6
+  port: 1270
+  server: 151.244.213.26
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇩🇪 德国 | DEU 11
+  port: 11371
+  server: 64.204.147.69
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🆓公益-CA_speednode_0001
+  port: 443
+  server: 142.44.210.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: 🆓公益-DE_speednode_0004
   port: 443
   server: 193.233.75.115
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
+- name: 🆓公益-DE_speednode_0005
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓公益-DE_speednode_0007
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 167.172.172.190
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: testuser1
+- name: 🆓公益-DE_speednode_0008
+  port: 443
+  server: 176.94.74.21
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓公益-GB_speednode_0028
+  password: -D3s0GRfhYcd9Z4vaBy04ina
+  port: 62000
+  server: 87.83.236.186
+  tls: false
+  type: socks5
+  udp: true
+  username: ks8783236c597
+- name: 🆓sun-🇩🇪 德国 | DEU 3
+  server: 64.204.147.25
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: 🆓sun-🇧🇷 巴西 | BRA 7
+  server: 151.244.213.24
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🆓sun-🇩🇪 德国 | DEU 5
+  server: 64.204.147.251
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🆓sun-🇩🇪 德国 | DEU 6
+  server: 64.204.147.53
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
   udp: true
 - name: 前置-02
   server: 202.50.253.69
@@ -2445,134 +2614,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 前置-06
-  server: 172.236.234.169
-  port: 20000
-  udp: true
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria2
-  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
-- name: 前置-07
-  server: 172.233.130.78
-  port: 20000
-  udp: true
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
-- name: 前置-08
-  server: 172.236.234.169
-  port: 20000
-  udp: true
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria2
-  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
-- name: 前置-09
-  server: 172.233.130.78
-  port: 20000
-  udp: true
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
-- name: 前置-13
-  type: trojan
-  server: aws-jp02v4.52pokemon66.cc
-  port: 443
-  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
-  udp: true
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 前置-14
-  type: trojan
-  server: aws-jp02v4.52pokemon66.cc
-  port: 443
-  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
-  udp: true
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 前置-15
-  server: 42.200.231.121
-  port: 20000
-  udp: true
-  skip-cert-verify: true
-  sni: www.78778m.cn
-  type: hysteria2
-  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
-- name: 前置-16
-  server: 42.200.231.128
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  sni: www.78778m.cn
-  type: hysteria2
-  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
-- name: 前置-19
-  server: 42.200.231.121
-  port: 20000
-  udp: true
-  skip-cert-verify: true
-  sni: www.78778m.cn
-  type: hysteria2
-  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
-- name: 前置-20
-  server: 42.200.231.128
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  sni: www.78778m.cn
-  type: hysteria2
-  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
-- name: 前置-23
-  server: 103.3.63.156
-  port: 20000
-  udp: true
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
-- name: 前置-26
-  server: 103.3.63.156
-  port: 20000
-  udp: true
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
-- name: 前置-29
-  type: trojan
-  server: aws-sg02v4.52pokemon66.cc
-  port: 443
-  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
-  udp: true
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 前置-33
-  type: trojan
-  server: aws-sg02v4.52pokemon66.cc
-  port: 443
-  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
-  udp: true
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 前置-37
-  type: trojan
-  server: 15.164.235.124
-  port: 443
-  password: 187e8e04-ffac-4187-ad2c-1883122a89f1
-  udp: true
-  sni: m.sinsangmarket.kr
-  skip-cert-verify: true
-- name: 前置-38
-  type: trojan
-  server: 15.164.235.124
-  port: 443
-  password: 5853125a-8bcb-4b5b-af62-9d8bab2a6222
-  udp: true
-  sni: m.sinsangmarket.kr
-  skip-cert-verify: true
 - alterId: 0
   cipher: auto
   name: 前置-17
@@ -2584,6 +2625,53 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 前置-03
+  server: 151.244.213.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 前置-04
+  server: 151.244.213.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 前置-07
+  server: 151.244.213.33
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 前置-10
+  port: 11371
+  server: 151.244.213.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 前置-14
+  server: 64.204.147.161
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 profile:
   store-selected: true
 proxy-groups:
@@ -2591,34 +2679,42 @@ proxy-groups:
   type: select
   proxies:
   - 🆓无敌前置-前置-17
+  - 🆓无敌前置-前置-35
   - 🆓无敌前置-前置-22
+  - 🆓无敌前置-前置-27
   - 🆓无敌前置-前置-32
   - 🆓无敌前置-前置-04
   - 🆓无敌前置-前置-12
-  - 🆓无敌前置-前置-06
   - 🆓无敌前置-前置-02
+  - 🆓无敌前置-前置-05
+  - 🆓无敌前置-前置-03
+  - 🆓无敌前置-前置-07
   - 🆓无敌前置-前置-14
-  - 🆓公益-🇸🇬[www.v2nodes.com] vless-#6
+  - '🆓公益-🇧🇷 巴西 | BRA #1'
+  - 🆓公益-🏳[www.v2nodes.com] ss
+  - 🆓公益-🇯🇵JP_1|4.8MB/s
+  - 🆓公益-🇩🇪DE_2|1.2MB/s
+  - 🆓公益-🇧🇷 巴西 | BRA 2
+  - 🆓公益-🇧🇷 巴西 | BRA 6
+  - 🆓公益-🇩🇪 德国 | DEU 11
+  - 🆓公益-CA_speednode_0001
   - 🆓公益-DE_speednode_0004
+  - 🆓公益-DE_speednode_0005
+  - 🆓公益-DE_speednode_0007
+  - 🆓公益-DE_speednode_0008
+  - 🆓公益-GB_speednode_0028
+  - 🆓sun-🇩🇪 德国 | DEU 3
+  - 🆓sun-🇧🇷 巴西 | BRA 7
+  - 🆓sun-🇩🇪 德国 | DEU 5
+  - 🆓sun-🇩🇪 德国 | DEU 6
   - 前置-02
   - 前置-05
-  - 前置-06
-  - 前置-07
-  - 前置-08
-  - 前置-09
-  - 前置-13
-  - 前置-14
-  - 前置-15
-  - 前置-16
-  - 前置-19
-  - 前置-20
-  - 前置-23
-  - 前置-26
-  - 前置-29
-  - 前置-33
-  - 前置-37
-  - 前置-38
   - 前置-17
+  - 前置-03
+  - 前置-04
+  - 前置-07
+  - 前置-10
+  - 前置-14
   - 👉第一步·先选前置（挑绿的节点）
   default: 🆓无敌前置-前置-17
 - name: 落地-US-ISP
