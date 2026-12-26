@@ -2352,13 +2352,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🆓无敌前置-前置-22
-  password: DJy1T0dt
-  port: 42000
-  server: 144.225.47.8
-  type: socks5
-  username: Tek2x6av
-  udp: true
 - name: 🆓无敌前置-前置-27
   password: RRWtX6XP
   port: 62000
@@ -2435,18 +2428,33 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🆓公益-🇸🇬[www.v2nodes.com] vless-#7
+  network: ws
+  port: 443
+  server: 104.18.37.154
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
 - cipher: aes-256-gcm
-  name: '🆓公益-🇧🇷 巴西 | BRA #4'
+  name: '🆓公益-🇧🇷 巴西 | BRA #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.244.213.9
+  server: 151.244.213.45
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🆓公益-🇧🇷 巴西 | BRA #1'
+  name: '🆓公益-🇧🇷 巴西 | BRA #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.244.213.27
+  server: 151.244.213.9
   type: ss
   udp: true
 - name: 🆓公益-DE_speednode_0004
@@ -2456,89 +2464,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🆓sun-🇧🇷 巴西 | BRA 16
-  server: 151.244.213.26
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🆓sun-🇧🇷 巴西 | BRA 4
-  server: 151.244.213.35
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🆓sun-🇲🇽 墨西哥 | MEX
-  server: 151.242.20.26
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🆓sun-🇱🇻 拉脱维亚 | LVA 2
-  server: 144.31.174.188
-  port: 17443
-  type: vless
-  uuid: cbc642b4-1b87-4eab-aa3b-79ac296483ff
-  tls: true
-  reality-opts:
-    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
-    short-id: f28145401b4f633a
-  servername: www.samsung.com
-  client-fingerprint: firefox
-  network: xhttp
-  udp: true
-- name: 🆓sun-🇬🇧 英国 | GBR
-  server: 38.114.120.97
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🆓anaer-德国 002
-  type: vless
-  network: http
-  server: 83ba93671d.xorvia.ir
-  port: 2091
-  uuid: 152a0c84-82e4-4013-87f0-9389077dcb70
-  tls: false
-  udp: true
-  encryption: mlkem768x25519plus.native.0rtt.Eo1Ivu7F9ccWpcMaZHHcB0tD5jk9xATf51LoXF0ChlI
-  http-opts:
-    headers:
-      Host:
-      - tgju.org/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
-    method: GET
-    path:
-    - /
-- name: 🆓anaer-美国 018
-  type: vmess
-  network: tcp
-  server: 64.204.147.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
 - name: 前置-02
   server: 202.50.253.69
   port: 11371
@@ -2622,7 +2547,6 @@ proxy-groups:
   type: select
   proxies:
   - 🆓无敌前置-前置-35
-  - 🆓无敌前置-前置-22
   - 🆓无敌前置-前置-27
   - 🆓无敌前置-前置-32
   - 🆓无敌前置-前置-04
@@ -2632,16 +2556,10 @@ proxy-groups:
   - 🆓无敌前置-前置-03
   - 🆓无敌前置-前置-07
   - 🆓无敌前置-前置-14
-  - '🆓公益-🇧🇷 巴西 | BRA #4'
-  - '🆓公益-🇧🇷 巴西 | BRA #1'
+  - 🆓公益-🇸🇬[www.v2nodes.com] vless-#7
+  - '🆓公益-🇧🇷 巴西 | BRA #3'
+  - '🆓公益-🇧🇷 巴西 | BRA #7'
   - 🆓公益-DE_speednode_0004
-  - 🆓sun-🇧🇷 巴西 | BRA 16
-  - 🆓sun-🇧🇷 巴西 | BRA 4
-  - 🆓sun-🇲🇽 墨西哥 | MEX
-  - 🆓sun-🇱🇻 拉脱维亚 | LVA 2
-  - 🆓sun-🇬🇧 英国 | GBR
-  - 🆓anaer-德国 002
-  - 🆓anaer-美国 018
   - 前置-02
   - 前置-05
   - 前置-17
