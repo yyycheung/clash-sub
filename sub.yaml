@@ -2345,12 +2345,25 @@ proxies:
   username: isp_cc91a649
   password: =4wl_b4fYkLG
   dialer-proxy: 前置-机场
+- name: 🆓无敌前置-前置-17
+  password: sZnD8GTz
+  port: 42000
+  server: 144.225.47.68
+  type: socks5
+  username: DJy1T0dt
 - name: 🆓无敌前置-前置-35
   port: 443
   server: 103.86.117.202
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
+- name: 🆓无敌前置-前置-22
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.8
+  type: socks5
+  username: Tek2x6av
   udp: true
 - name: 🆓无敌前置-前置-27
   password: RRWtX6XP
@@ -2381,17 +2394,6 @@ proxies:
   tls: true
   sni: 51.15.185.53
   skip-cert-verify: true
-- name: 🆓无敌前置-前置-02
-  server: 202.50.253.69
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
 - name: 🆓无敌前置-前置-05
   port: 443
   server: 172.64.69.89
@@ -2429,12 +2431,25 @@ proxies:
   servername: xmfhlpy.com
   udp: true
 - cipher: aes-256-gcm
-  name: '🆓公益-🇧🇷 巴西 | BRA #2'
+  name: 🆓公益-🇩🇪DE_3|2.6MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.244.213.45
+  server: 64.204.147.90
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: 🆓公益-🇩🇪DE_4|2.3MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.145
+  type: ss
+  udp: true
+- name: 🆓wzm-[218ms] A+🟢🇺🇸mob_dokng.com
+  password: tta09q3b
+  port: 62000
+  server: 23.230.200.136
+  type: socks5
+  username: uqywawrz
 - name: 前置-02
   server: 202.50.253.69
   port: 11371
@@ -2517,17 +2532,20 @@ proxy-groups:
 - name: 前置-机场
   type: select
   proxies:
+  - 🆓无敌前置-前置-17
   - 🆓无敌前置-前置-35
+  - 🆓无敌前置-前置-22
   - 🆓无敌前置-前置-27
   - 🆓无敌前置-前置-32
   - 🆓无敌前置-前置-04
   - 🆓无敌前置-前置-12
-  - 🆓无敌前置-前置-02
   - 🆓无敌前置-前置-05
   - 🆓无敌前置-前置-03
   - 🆓无敌前置-前置-07
   - 🆓无敌前置-前置-14
-  - '🆓公益-🇧🇷 巴西 | BRA #2'
+  - 🆓公益-🇩🇪DE_3|2.6MB/s
+  - 🆓公益-🇩🇪DE_4|2.3MB/s
+  - 🆓wzm-[218ms] A+🟢🇺🇸mob_dokng.com
   - 前置-02
   - 前置-05
   - 前置-17
@@ -2537,7 +2555,7 @@ proxy-groups:
   - 前置-10
   - 前置-14
   - 👉第一步·先选前置（挑绿的节点）
-  default: 🆓无敌前置-前置-35
+  default: 🆓无敌前置-前置-17
 - name: 落地-US-ISP
   type: select
   proxies:
