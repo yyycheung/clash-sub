@@ -2394,6 +2394,17 @@ proxies:
   tls: true
   sni: 51.15.185.53
   skip-cert-verify: true
+- name: 🆓无敌前置-前置-02
+  server: 202.50.253.69
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 - name: 🆓无敌前置-前置-05
   port: 443
   server: 172.64.69.89
@@ -2430,26 +2441,203 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
+- name: 🆓公益-🇹🇭[www.v2nodes.com] vless-
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  servername: aisplay.ais.co.th
+  tls: false
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  ws-opts:
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+    path: /put
 - cipher: aes-256-gcm
-  name: 🆓公益-🇩🇪DE_3|2.6MB/s
+  name: 🆓公益-🇧🇷[www.v2nodes.com] ss-BR-
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.90
+  server: 151.244.213.45
   type: ss
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇧🇷BR_3|1.1MB/s
+  network: tcp
+  port: 11371
+  server: 151.244.213.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
   udp: true
-- cipher: aes-256-gcm
-  name: 🆓公益-🇩🇪DE_4|2.3MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.145
-  type: ss
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: '0'
+  cipher: auto
+  name: 🆓公益-🇧🇷BR_4|1.8MB/s
+  network: tcp
+  port: 11371
+  server: 151.244.213.60
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
   udp: true
-- name: 🆓wzm-[218ms] A+🟢🇺🇸mob_dokng.com
-  password: tta09q3b
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🆓公益-US_speednode_0191
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓公益-🇳🇱NL_8|3.1MB/s
+  port: 443
+  server: 51.15.24.45
+  skip-cert-verify: true
+  tls: true
+  type: http
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇧🇷 巴西 | BRA 5
+  port: 11371
+  server: 151.244.213.51
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🆓公益-DE_speednode_0005
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓公益-FR_speednode_0017
+  password: None
+  port: 23856
+  server: 51.159.225.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓公益-🇹🇼TW_1|1.2MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 🆓公益-🇯🇵JP_1|3.6MB/s
+  port: 443
+  server: 18.182.134.122
+  skip-cert-verify: true
+  tls: true
+  type: http
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇧🇷 巴西 | BRA
+  port: 1270
+  server: 151.244.213.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇧🇷 巴西 | BRA 3
+  port: 11371
+  server: 151.244.213.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇩🇪 德国 | DEU 10
+  port: 1270
+  server: 64.204.147.251
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇬🇧 英国 | GBR 3
+  port: 11371
+  server: 176.126.192.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🆓公益-DE_speednode_0004
+  port: 443
+  server: 193.233.75.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓公益-DE_speednode_0007
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 167.172.172.190
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: testuser1
+- name: 🆓公益-DE_speednode_0008
+  port: 443
+  server: 176.94.74.21
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🆓公益-GB_speednode_0028
+  password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000
-  server: 23.230.200.136
+  server: 87.83.236.186
+  tls: false
   type: socks5
-  username: uqywawrz
+  udp: true
+  username: ks8783236c597
+- name: 🆓sun-🇮🇳 印度 | IND
+  server: 217.217.250.170
+  port: 443
+  type: vless
+  uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
+  tls: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro
+    short-id: 79ce32eef8138ae8
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🆓sun-🇩🇪 德国 | DEU 8
+  server: 64.204.147.53
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 - name: 前置-02
   server: 202.50.253.69
   port: 11371
@@ -2539,13 +2727,32 @@ proxy-groups:
   - 🆓无敌前置-前置-32
   - 🆓无敌前置-前置-04
   - 🆓无敌前置-前置-12
+  - 🆓无敌前置-前置-02
   - 🆓无敌前置-前置-05
   - 🆓无敌前置-前置-03
   - 🆓无敌前置-前置-07
   - 🆓无敌前置-前置-14
-  - 🆓公益-🇩🇪DE_3|2.6MB/s
-  - 🆓公益-🇩🇪DE_4|2.3MB/s
-  - 🆓wzm-[218ms] A+🟢🇺🇸mob_dokng.com
+  - 🆓公益-🇹🇭[www.v2nodes.com] vless-
+  - 🆓公益-🇧🇷[www.v2nodes.com] ss-BR-
+  - 🆓公益-🇧🇷BR_3|1.1MB/s
+  - 🆓公益-🇧🇷BR_4|1.8MB/s
+  - 🆓公益-US_speednode_0191
+  - 🆓公益-🇳🇱NL_8|3.1MB/s
+  - 🆓公益-🇧🇷 巴西 | BRA 5
+  - 🆓公益-DE_speednode_0005
+  - 🆓公益-FR_speednode_0017
+  - 🆓公益-🇹🇼TW_1|1.2MB/s
+  - 🆓公益-🇯🇵JP_1|3.6MB/s
+  - 🆓公益-🇧🇷 巴西 | BRA
+  - 🆓公益-🇧🇷 巴西 | BRA 3
+  - 🆓公益-🇩🇪 德国 | DEU 10
+  - 🆓公益-🇬🇧 英国 | GBR 3
+  - 🆓公益-DE_speednode_0004
+  - 🆓公益-DE_speednode_0007
+  - 🆓公益-DE_speednode_0008
+  - 🆓公益-GB_speednode_0028
+  - 🆓sun-🇮🇳 印度 | IND
+  - 🆓sun-🇩🇪 德国 | DEU 8
   - 前置-02
   - 前置-05
   - 前置-17
