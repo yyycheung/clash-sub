@@ -2345,25 +2345,12 @@ proxies:
   username: isp_cc91a649
   password: =4wl_b4fYkLG
   dialer-proxy: 前置-机场
-- name: 🆓无敌前置-前置-17
-  password: sZnD8GTz
-  port: 42000
-  server: 144.225.47.68
-  type: socks5
-  username: DJy1T0dt
 - name: 🆓无敌前置-前置-35
   port: 443
   server: 103.86.117.202
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: 🆓无敌前置-前置-22
-  password: DJy1T0dt
-  port: 42000
-  server: 144.225.47.8
-  type: socks5
-  username: Tek2x6av
   udp: true
 - name: 🆓无敌前置-前置-27
   password: RRWtX6XP
@@ -2441,134 +2428,12 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🆓公益-🇸🇬[www.v2nodes.com] vless-#7
-  network: ws
-  port: 443
-  server: 104.18.37.154
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
 - cipher: aes-256-gcm
-  name: '🆓公益-🇧🇷 巴西 | BRA #3'
+  name: '🆓公益-🇧🇷 巴西 | BRA #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.244.213.45
   type: ss
-  udp: true
-- name: 🆓公益-DE_speednode_0004
-  port: 443
-  server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-SE_speednode_0124
-  port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓sun-🇩🇪 德国 | DEU 2
-  server: 64.204.147.25
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: 🆓sun-🇧🇷 巴西 | BRA 5
-  server: 151.244.213.25
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: 🆓sun-🇧🇷 巴西 | BRA 7
-  server: 151.244.213.52
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: 🆓sun-🇧🇷 巴西 | BRA 13
-  server: 151.244.213.53
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🆓sun-🇩🇪 德国 | DEU 6
-  server: 64.204.147.69
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🆓sun-🇧🇷 巴西 | BRA
-  server: 151.244.213.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🆓sun-🇩🇪 德国 | DEU 9
-  server: sclass-c2.catcat321.com
-  port: 20003
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-  udp: true
-- name: 🆓sun-🇧🇷 巴西 | BRA 6
-  server: 151.244.213.43
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
   udp: true
 - name: 前置-02
   server: 202.50.253.69
@@ -2652,9 +2517,7 @@ proxy-groups:
 - name: 前置-机场
   type: select
   proxies:
-  - 🆓无敌前置-前置-17
   - 🆓无敌前置-前置-35
-  - 🆓无敌前置-前置-22
   - 🆓无敌前置-前置-27
   - 🆓无敌前置-前置-32
   - 🆓无敌前置-前置-04
@@ -2664,18 +2527,7 @@ proxy-groups:
   - 🆓无敌前置-前置-03
   - 🆓无敌前置-前置-07
   - 🆓无敌前置-前置-14
-  - 🆓公益-🇸🇬[www.v2nodes.com] vless-#7
-  - '🆓公益-🇧🇷 巴西 | BRA #3'
-  - 🆓公益-DE_speednode_0004
-  - 🆓公益-SE_speednode_0124
-  - 🆓sun-🇩🇪 德国 | DEU 2
-  - 🆓sun-🇧🇷 巴西 | BRA 5
-  - 🆓sun-🇧🇷 巴西 | BRA 7
-  - 🆓sun-🇧🇷 巴西 | BRA 13
-  - 🆓sun-🇩🇪 德国 | DEU 6
-  - 🆓sun-🇧🇷 巴西 | BRA
-  - 🆓sun-🇩🇪 德国 | DEU 9
-  - 🆓sun-🇧🇷 巴西 | BRA 6
+  - '🆓公益-🇧🇷 巴西 | BRA #2'
   - 前置-02
   - 前置-05
   - 前置-17
@@ -2685,7 +2537,7 @@ proxy-groups:
   - 前置-10
   - 前置-14
   - 👉第一步·先选前置（挑绿的节点）
-  default: 🆓无敌前置-前置-17
+  default: 🆓无敌前置-前置-35
 - name: 落地-US-ISP
   type: select
   proxies:
