@@ -2345,18 +2345,19 @@ proxies:
   username: isp_cc91a649
   password: =4wl_b4fYkLG
   dialer-proxy: 前置-机场
-- name: 🆓无敌前置-前置-17
-  password: sZnD8GTz
-  port: 42000
-  server: 144.225.47.68
-  type: socks5
-  username: DJy1T0dt
 - name: 🆓无敌前置-前置-35
   port: 443
   server: 103.86.117.202
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
+- name: 🆓无敌前置-前置-22
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.8
+  type: socks5
+  username: Tek2x6av
   udp: true
 - name: 🆓无敌前置-前置-27
   password: RRWtX6XP
@@ -2401,74 +2402,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🆓sun-🇺🇸 美国 | USA 3
-  server: guessable-turnpikes.cdn-content.com
-  port: 443
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  tls: true
-  packet-encoding: xudp
-  servername: guessable-turnpikes.cdn-content.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-  udp: true
-- name: 🆓sun-🇺🇸 美国 | USA 5
-  server: piracy-android.video-streams.org
-  port: 443
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  tls: true
-  alpn:
-  - http/1.1
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-  udp: true
-- name: 🆓sun-🇺🇸 美国 | USA
-  server: 140.248.145.242
-  port: 443
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  tls: true
-  alpn:
-  - http/1.1
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-  udp: true
-- name: 🆓sun-🇩🇪 德国 | DEU 12
-  server: 52.31.255.135
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
-  udp: true
-- name: 🆓anaer-美国 012
-  type: vless
-  network: ws
-  server: imaginary-warren.video-streams.org
-  port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  servername: imaginary-warren.video-streams.org
-  tls: true
-  udp: true
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: imaginary-warren.video-streams.org
-    path: /ws
 - name: 前置-02
   server: 202.50.253.69
   port: 11371
@@ -2551,19 +2484,14 @@ proxy-groups:
 - name: 前置-机场
   type: select
   proxies:
-  - 🆓无敌前置-前置-17
   - 🆓无敌前置-前置-35
+  - 🆓无敌前置-前置-22
   - 🆓无敌前置-前置-27
   - 🆓无敌前置-前置-32
   - 🆓无敌前置-前置-04
   - 🆓无敌前置-前置-12
   - 🆓无敌前置-前置-05
   - 🆓公益-DE_speednode_0004
-  - 🆓sun-🇺🇸 美国 | USA 3
-  - 🆓sun-🇺🇸 美国 | USA 5
-  - 🆓sun-🇺🇸 美国 | USA
-  - 🆓sun-🇩🇪 德国 | DEU 12
-  - 🆓anaer-美国 012
   - 前置-02
   - 前置-05
   - 前置-17
@@ -2573,7 +2501,7 @@ proxy-groups:
   - 前置-10
   - 前置-14
   - 👉第一步·先选前置（挑绿的节点）
-  default: 🆓无敌前置-前置-17
+  default: 🆓无敌前置-前置-35
 - name: 落地-US-ISP
   type: select
   proxies:
@@ -2958,6 +2886,7 @@ rules:
 - DOMAIN-SUFFIX,office365.com,前置-机场
 - DOMAIN-SUFFIX,msauth.net,前置-机场
 - DOMAIN-SUFFIX,msftauth.net,前置-机场
+- DOMAIN-SUFFIX,stripe.com,前置-机场
 - DOMAIN-SUFFIX,windows.net,前置-机场
 - DOMAIN-SUFFIX,nodebuf.com,落地-US-ISP
 - GEOSITE,private,DIRECT
