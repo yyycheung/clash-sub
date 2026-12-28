@@ -2358,13 +2358,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🆓无敌前置-前置-22
-  password: DJy1T0dt
-  port: 42000
-  server: 144.225.47.8
-  type: socks5
-  username: Tek2x6av
-  udp: true
 - name: 🆓无敌前置-前置-27
   password: RRWtX6XP
   port: 62000
@@ -2394,17 +2387,6 @@ proxies:
   tls: true
   sni: 51.15.185.53
   skip-cert-verify: true
-- name: 🆓无敌前置-前置-02
-  server: 202.50.253.69
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
 - name: 🆓无敌前置-前置-05
   port: 443
   server: 172.64.69.89
@@ -2412,175 +2394,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🆓无敌前置-前置-03
-  server: 151.244.213.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🆓无敌前置-前置-07
-  server: 151.244.213.33
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🆓无敌前置-前置-14
-  server: 64.204.147.161
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🆓公益-🇹🇭[www.v2nodes.com] vless-
-  network: ws
-  port: 80
-  server: aisplay.ais.co.th
-  servername: aisplay.ais.co.th
-  tls: false
-  type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  ws-opts:
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-    path: /put
-- cipher: aes-256-gcm
-  name: 🆓公益-🇧🇷[www.v2nodes.com] ss-BR-
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.244.213.45
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🆓公益-🇧🇷BR_3|1.1MB/s
-  network: tcp
-  port: 11371
-  server: 151.244.213.6
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: '0'
-  cipher: auto
-  name: 🆓公益-🇧🇷BR_4|1.8MB/s
-  network: tcp
-  port: 11371
-  server: 151.244.213.60
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🆓公益-US_speednode_0191
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-🇳🇱NL_8|3.1MB/s
-  port: 443
-  server: 51.15.24.45
-  skip-cert-verify: true
-  tls: true
-  type: http
-- alterId: 0
-  cipher: auto
-  name: 🆓公益-🇧🇷 巴西 | BRA 5
-  port: 11371
-  server: 151.244.213.51
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🆓公益-DE_speednode_0005
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-FR_speednode_0017
-  password: None
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-🇹🇼TW_1|1.2MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🆓公益-🇯🇵JP_1|3.6MB/s
-  port: 443
-  server: 18.182.134.122
-  skip-cert-verify: true
-  tls: true
-  type: http
-- alterId: 0
-  cipher: auto
-  name: 🆓公益-🇧🇷 巴西 | BRA
-  port: 1270
-  server: 151.244.213.35
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🆓公益-🇧🇷 巴西 | BRA 3
-  port: 11371
-  server: 151.244.213.42
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🆓公益-🇩🇪 德国 | DEU 10
-  port: 1270
-  server: 64.204.147.251
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🆓公益-🇬🇧 英国 | GBR 3
-  port: 11371
-  server: 176.126.192.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 🆓公益-DE_speednode_0004
   port: 443
   server: 193.233.75.115
@@ -2588,56 +2401,74 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🆓公益-DE_speednode_0007
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 167.172.172.190
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: testuser1
-- name: 🆓公益-DE_speednode_0008
-  port: 443
-  server: 176.94.74.21
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-GB_speednode_0028
-  password: -D3s0GRfhYcd9Z4vaBy04ina
-  port: 62000
-  server: 87.83.236.186
-  tls: false
-  type: socks5
-  udp: true
-  username: ks8783236c597
-- name: 🆓sun-🇮🇳 印度 | IND
-  server: 217.217.250.170
+- name: 🆓sun-🇺🇸 美国 | USA 3
+  server: guessable-turnpikes.cdn-content.com
   port: 443
   type: vless
-  uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   tls: true
   packet-encoding: xudp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro
-    short-id: 79ce32eef8138ae8
-  servername: www.ubuntu.com
+  servername: guessable-turnpikes.cdn-content.com
   client-fingerprint: chrome
-  network: tcp
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
   udp: true
-- name: 🆓sun-🇩🇪 德国 | DEU 8
-  server: 64.204.147.53
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🆓sun-🇺🇸 美国 | USA 5
+  server: piracy-android.video-streams.org
+  port: 443
+  type: vless
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+  alpn:
+  - http/1.1
+  servername: piracy-android.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
   udp: true
+- name: 🆓sun-🇺🇸 美国 | USA
+  server: 140.248.145.242
+  port: 443
+  type: vless
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  tls: true
+  alpn:
+  - http/1.1
+  servername: piracy-android.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+  udp: true
+- name: 🆓sun-🇩🇪 德国 | DEU 12
+  server: 52.31.255.135
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
+  udp: true
+- name: 🆓anaer-美国 012
+  type: vless
+  network: ws
+  server: imaginary-warren.video-streams.org
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  servername: imaginary-warren.video-streams.org
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: imaginary-warren.video-streams.org
+    path: /ws
 - name: 前置-02
   server: 202.50.253.69
   port: 11371
@@ -2722,37 +2553,17 @@ proxy-groups:
   proxies:
   - 🆓无敌前置-前置-17
   - 🆓无敌前置-前置-35
-  - 🆓无敌前置-前置-22
   - 🆓无敌前置-前置-27
   - 🆓无敌前置-前置-32
   - 🆓无敌前置-前置-04
   - 🆓无敌前置-前置-12
-  - 🆓无敌前置-前置-02
   - 🆓无敌前置-前置-05
-  - 🆓无敌前置-前置-03
-  - 🆓无敌前置-前置-07
-  - 🆓无敌前置-前置-14
-  - 🆓公益-🇹🇭[www.v2nodes.com] vless-
-  - 🆓公益-🇧🇷[www.v2nodes.com] ss-BR-
-  - 🆓公益-🇧🇷BR_3|1.1MB/s
-  - 🆓公益-🇧🇷BR_4|1.8MB/s
-  - 🆓公益-US_speednode_0191
-  - 🆓公益-🇳🇱NL_8|3.1MB/s
-  - 🆓公益-🇧🇷 巴西 | BRA 5
-  - 🆓公益-DE_speednode_0005
-  - 🆓公益-FR_speednode_0017
-  - 🆓公益-🇹🇼TW_1|1.2MB/s
-  - 🆓公益-🇯🇵JP_1|3.6MB/s
-  - 🆓公益-🇧🇷 巴西 | BRA
-  - 🆓公益-🇧🇷 巴西 | BRA 3
-  - 🆓公益-🇩🇪 德国 | DEU 10
-  - 🆓公益-🇬🇧 英国 | GBR 3
   - 🆓公益-DE_speednode_0004
-  - 🆓公益-DE_speednode_0007
-  - 🆓公益-DE_speednode_0008
-  - 🆓公益-GB_speednode_0028
-  - 🆓sun-🇮🇳 印度 | IND
-  - 🆓sun-🇩🇪 德国 | DEU 8
+  - 🆓sun-🇺🇸 美国 | USA 3
+  - 🆓sun-🇺🇸 美国 | USA 5
+  - 🆓sun-🇺🇸 美国 | USA
+  - 🆓sun-🇩🇪 德国 | DEU 12
+  - 🆓anaer-美国 012
   - 前置-02
   - 前置-05
   - 前置-17
