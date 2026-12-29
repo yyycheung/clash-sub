@@ -2345,12 +2345,6 @@ proxies:
   username: isp_cc91a649
   password: =4wl_b4fYkLG
   dialer-proxy: 前置-机场
-- name: 🆓无敌前置-前置-17
-  password: sZnD8GTz
-  port: 42000
-  server: 144.225.47.68
-  type: socks5
-  username: DJy1T0dt
 - name: 🆓无敌前置-前置-35
   port: 443
   server: 103.86.117.202
@@ -2358,12 +2352,12 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🆓无敌前置-前置-22
-  password: DJy1T0dt
-  port: 42000
-  server: 144.225.47.8
+- name: 🆓无敌前置-前置-27
+  password: RRWtX6XP
+  port: 62000
+  server: 203.84.138.59
   type: socks5
-  username: Tek2x6av
+  username: 9tcjLp2W
   udp: true
 - name: 🆓无敌前置-前置-32
   password: None
@@ -2373,20 +2367,63 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🆓无敌前置-前置-04
-  type: http
-  server: 159.69.94.125
+- name: 🆓无敌前置-前置-05
   port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
-  tls: true
+- name: 🆓公益-🇭🇰HK_2|2.1MB/s
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
   skip-cert-verify: true
-- name: 🆓无敌前置-前置-12
-  type: http
-  server: 51.15.185.53
+  type: socks5
+  username: socks
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇩🇪 德国 | DEU
+  port: 1270
+  server: 64.204.147.62
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🆓公益-🇩🇪 德国 | DEU 2
+  port: 1270
+  server: 151.242.31.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🆓公益-🇮🇹 意大利 | ITA #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.83
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🆓公益-🇮🇹 意大利 | ITA #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.74
+  type: ss
+  udp: true
+- name: 🆓公益-CA_speednode_0001
   port: 443
-  tls: true
-  sni: 51.15.185.53
+  server: 142.44.210.129
   skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: 🆓公益-DE_speednode_0004
   port: 443
   server: 193.233.75.115
@@ -2394,70 +2431,39 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🆓sun-🇺🇸 美国 | USA 14
-  server: 199.232.153.242
+- name: 🆓公益-DE_speednode_0005
   port: 443
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  server: 213.109.163.119
+  skip-cert-verify: true
   tls: true
-  servername: anecdotal-part.video-streams.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: anecdotal-part.video-streams.org
+  type: http
   udp: true
-- name: 🆓sun-🇺🇸 美国 | USA 18
-  server: 188.114.97.6
-  port: 2083
-  type: vless
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+- name: 🆓公益-GB_speednode_0028
+  password: -D3s0GRfhYcd9Z4vaBy04ina
+  port: 62000
+  server: 87.83.236.186
+  tls: false
+  type: socks5
+  udp: true
+  username: ks8783236c597
+- name: 🆓公益-NL_speednode_0049
+  password: 'null'
+  port: 443
+  server: 185.140.209.235
+  skip-cert-verify: true
   tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
+  type: http
   udp: true
-- name: 🆓sun-🇩🇪 德国 | DEU 5
-  server: 35.180.134.33
+  username: 'null'
+- name: 🆓sun-🇩🇪 德国 | DEU 2
+  server: 34.254.180.71
   port: 443
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
   udp: true
-- name: 🆓sun-🇩🇪 德国 | DEU 8
-  server: zhenti.zalize.com
-  port: 443
-  type: vless
-  uuid: 97ff65fa-ce80-42ed-b546-1514829c4ce1
-  tls: true
-  encryption: mlkem768x25519plus.native.0rtt.L5jXw-7wN-AfP8yL2ZAcXrjC-ExaHJuPnOB6Q2p6BTg
-  servername: ded1.ircdn.lat
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /30262/api
-    headers:
-      Host: ded1.ircdn.lat
-    v2ray-http-upgrade: true
-  udp: true
-- name: 🆓sun-🇬🇧 英国 | GBR 7
-  server: 149.7.16.241
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🆓sun-🇬🇧 英国 | GBR 8
-  server: 149.7.16.241
+- name: 🆓sun-🇮🇹 意大利 | ITA 6
+  server: 202.50.253.88
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -2470,8 +2476,68 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- name: 🆓sun-🇪🇸 西班牙 | ESP
-  server: 151.247.78.6
+- name: 🆓sun-🇧🇷 巴西 | BRA 2
+  server: 151.243.137.69
+  port: 443
+  type: vless
+  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
+    short-id: 6e2db02bd362b772
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🆓sun-🇮🇹 意大利 | ITA 9
+  server: 202.50.253.79
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: 🆓sun-🇳🇱 荷兰 | NLD 2
+  server: binambinambinam2027.captain-na.com
+  port: 28206
+  type: vless
+  uuid: 5fd8c900-a346-4582-847a-df94dd5ed495
+  tls: true
+  reality-opts:
+    public-key: hcAveolDRjYkLmBcy8Z98JP6j5QkT3hDbE_P_UCQUB4
+    short-id: e4dc6b92cfba9bb9
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /
+    headers:
+      Host:
+      - www.cloudflare.com
+  udp: true
+- name: 🆓sun-🇱🇻 拉脱维亚 | LVA
+  server: 31.76.104.19
+  port: 2083
+  type: vless
+  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+  tls: true
+  servername: onecloudstream.com
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /vless-ws
+  udp: true
+- name: 🆓sun-🇮🇹 意大利 | ITA 7
+  server: 202.50.253.60
   port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -2480,35 +2546,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🆓anaer-瑞典 002
-  type: vless
-  network: ws
-  server: 146.75.37.242
-  port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  servername: joyfuller-altruists.quick-cdn.net
-  tls: true
   udp: true
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: joyfuller-altruists.quick-cdn.net
-    path: /ws
-- name: 🆓anaer-美国 015
-  type: vless
-  network: ws
-  server: imaginary-warren.video-streams.org
-  port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  servername: imaginary-warren.video-streams.org
+- name: 🆓anaer-美国 001
+  type: vmess
+  network: tcp
+  server: 64.204.147.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
   tls: true
-  udp: true
-  client-fingerprint: chrome
-  packet-encoding: xudp
-  ws-opts:
-    headers:
-      Host: imaginary-warren.video-streams.org
-    path: /ws
+  alterId: 0
+  cipher: auto
 - name: 前置-02
   server: 202.50.253.69
   port: 11371
@@ -2591,22 +2639,28 @@ proxy-groups:
 - name: 前置-机场
   type: select
   proxies:
-  - 🆓无敌前置-前置-17
   - 🆓无敌前置-前置-35
-  - 🆓无敌前置-前置-22
+  - 🆓无敌前置-前置-27
   - 🆓无敌前置-前置-32
-  - 🆓无敌前置-前置-04
-  - 🆓无敌前置-前置-12
+  - 🆓无敌前置-前置-05
+  - 🆓公益-🇭🇰HK_2|2.1MB/s
+  - 🆓公益-🇩🇪 德国 | DEU
+  - 🆓公益-🇩🇪 德国 | DEU 2
+  - '🆓公益-🇮🇹 意大利 | ITA #2'
+  - '🆓公益-🇮🇹 意大利 | ITA #4'
+  - 🆓公益-CA_speednode_0001
   - 🆓公益-DE_speednode_0004
-  - 🆓sun-🇺🇸 美国 | USA 14
-  - 🆓sun-🇺🇸 美国 | USA 18
-  - 🆓sun-🇩🇪 德国 | DEU 5
-  - 🆓sun-🇩🇪 德国 | DEU 8
-  - 🆓sun-🇬🇧 英国 | GBR 7
-  - 🆓sun-🇬🇧 英国 | GBR 8
-  - 🆓sun-🇪🇸 西班牙 | ESP
-  - 🆓anaer-瑞典 002
-  - 🆓anaer-美国 015
+  - 🆓公益-DE_speednode_0005
+  - 🆓公益-GB_speednode_0028
+  - 🆓公益-NL_speednode_0049
+  - 🆓sun-🇩🇪 德国 | DEU 2
+  - 🆓sun-🇮🇹 意大利 | ITA 6
+  - 🆓sun-🇧🇷 巴西 | BRA 2
+  - 🆓sun-🇮🇹 意大利 | ITA 9
+  - 🆓sun-🇳🇱 荷兰 | NLD 2
+  - 🆓sun-🇱🇻 拉脱维亚 | LVA
+  - 🆓sun-🇮🇹 意大利 | ITA 7
+  - 🆓anaer-美国 001
   - 前置-02
   - 前置-05
   - 前置-17
@@ -2616,7 +2670,7 @@ proxy-groups:
   - 前置-10
   - 前置-14
   - 👉第一步·先选前置（挑绿的节点）
-  default: 🆓无敌前置-前置-17
+  default: 🆓无敌前置-前置-35
 - name: 落地-US-ISP
   type: select
   proxies:
