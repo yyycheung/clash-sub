@@ -2534,25 +2534,12 @@ proxies:
   username: brd-customer-hl_7fe8f58f-zone-isp_proxy112-ip-142.111.237.164
   password: 5lojl2k5wd2k
   dialer-proxy: 前置-机场
-- name: 🆓无敌前置-前置-17
-  password: sZnD8GTz
-  port: 42000
-  server: 144.225.47.68
-  type: socks5
-  username: DJy1T0dt
 - name: 🆓无敌前置-前置-35
   port: 443
   server: 103.86.117.202
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: 🆓无敌前置-前置-22
-  password: DJy1T0dt
-  port: 42000
-  server: 144.225.47.8
-  type: socks5
-  username: Tek2x6av
   udp: true
 - name: 🆓无敌前置-前置-27
   password: RRWtX6XP
@@ -2569,13 +2556,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🆓无敌前置-前置-12
-  type: http
-  server: 51.15.185.53
-  port: 443
-  tls: true
-  sni: 51.15.185.53
-  skip-cert-verify: true
 - name: 🆓无敌前置-前置-05
   port: 443
   server: 172.64.69.89
@@ -2583,184 +2563,12 @@ proxies:
   tls: true
   type: http
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🆓公益-德国|@ripaojiedian
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  port: 443
-  server: a-3f5364904830.cuivert.ir
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  name: 🆓公益-🇳🇱NL_1|1.2MB/s
-  network: xhttp
-  port: 443
-  server: 196.240.4.36
-  servername: 267ace9f.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
-- alterId: 0
-  cipher: auto
-  name: 🆓公益-🇮🇹IT_6|3.2MB/s
-  port: 11371
-  server: 202.50.253.87
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🆓公益-🇩🇪DE_4|3.2MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🆓公益-NL_speednode_0059
-  password: 'null'
-  port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🆓公益-US_speednode_0179
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0079
-  password: None
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-🇻🇳VN_1|2.0MB/s
-  password: 480w0Yy4
-  port: 62000
-  server: 221.133.22.195
-  skip-cert-verify: true
+- name: 🆓公益-🇯🇵JP_1|1.2MB/s
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
   type: socks5
-  username: KUs4xRXd
-- name: 🆓公益-DE_speednode_0004
-  port: 443
-  server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-DE_speednode_0005
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-FR_speednode_0017
-  password: None
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-FR_speednode_0019
-  port: 19362
-  server: 51.159.225.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-NL_speednode_0061
-  port: 9002
-  server: 84.17.47.150
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0094
-  password: None
-  port: 9002
-  server: 193.176.84.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0076
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0112
-  port: 9002
-  server: 193.176.84.40
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - ir.sanich.loc.cc
-    method: GET
-    path:
-    - /google.com
-  name: '🆓公益-🇩🇪 德国 | DEU #8'
-  network: http
-  port: 25833
-  server: ir.sanich.loc.cc
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 38c5f7a1-c8bf-423f-b817-efb9b4f65180
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: '🆓公益-🇩🇪 德国 | DEU #12'
-  network: http
-  port: 80
-  server: grs3.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🆓公益-🇺🇸 美国 | USA #11'
-  network: ws
-  port: 443
-  server: 104.21.46.87
-  servername: lunex.zonexbest.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
-  ws-opts:
-    headers:
-      Host: lunex.zonexbest.xyz
-    path: /Lunex
+  username: paZFN3JA
 - name: 🆓公益-CA_speednode_0001
   port: 443
   server: 142.44.210.129
@@ -2768,39 +2576,9 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🆓公益-DE_speednode_0007
-  password: e4b72b531a2d10900519
+- name: 🆓公益-DE_speednode_0004
   port: 443
-  server: 167.172.172.190
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: testuser1
-- name: 🆓公益-DE_speednode_0008
-  port: 443
-  server: 176.94.74.21
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-DK_speednode_0009
-  port: 9002
-  server: 158.173.154.2
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-DK_speednode_0010
-  port: 9002
-  server: 158.173.154.3
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-FR_speednode_0020
-  port: 443
-  server: 82.66.235.221
+  server: 193.233.75.115
   skip-cert-verify: true
   tls: true
   type: http
@@ -2813,235 +2591,12 @@ proxies:
   type: socks5
   udp: true
   username: ks8783236c597
-- name: 🆓公益-NL_speednode_0048
-  password: 'null'
+- name: 🆓公益-US_speednode_0179
   port: 443
-  server: 103.97.88.154
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-  username: 'null'
-- name: 🆓公益-NL_speednode_0049
-  password: 'null'
-  port: 443
-  server: 185.140.209.235
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🆓公益-NL_speednode_0068
-  port: 9002
-  server: 84.17.47.126
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0070
-  port: 9002
-  server: 193.176.84.37
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0071
-  password: 'null'
-  port: 9002
-  server: 193.176.84.23
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🆓公益-RO_speednode_0073
-  port: 9002
-  server: 193.176.84.16
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0074
-  password: 'null'
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🆓公益-RO_speednode_0075
-  port: 9002
-  server: 193.176.84.35
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0077
-  port: 9002
-  server: 193.176.84.33
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0080
-  password: 'null'
-  port: 9002
-  server: 193.176.84.19
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🆓公益-RO_speednode_0083
-  password: None
-  port: 9002
-  server: 193.176.84.38
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0085
-  port: 9002
-  server: 193.176.84.30
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0090
-  port: 9002
-  server: 193.176.84.32
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0092
-  port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0096
-  password: 'null'
-  port: 9002
-  server: 193.176.84.36
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🆓公益-RO_speednode_0099
-  password: None
-  port: 9002
-  server: 193.176.84.20
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0103
-  password: None
-  port: 9002
-  server: 193.176.84.21
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0107
-  port: 9002
-  server: 193.176.84.18
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓公益-RO_speednode_0108
-  password: None
-  port: 9002
-  server: 193.176.84.17
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🆓sun-🇭🇰 香港 | HKG 3
-  server: 152.175.12.244
-  port: 55619
-  type: trojan
-  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: 🆓sun-🇳🇱 荷兰 | NLD 8
-  server: 95.155.131.133
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🆓sun-🇮🇹 意大利 | ITA
-  server: 202.50.253.60
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🆓sun-🇨🇭 瑞士 | CHE
-  server: 178.83.209.16
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: 🆓sun-🇸🇪 瑞典 | SWE
-  server: 82.41.162.192
-  port: 443
-  type: vless
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
-    short-id: 72970fffa25bc747
-  servername: ad3b88t.se5.h1clayd.shop
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🆓sun-🇩🇪 德国 | DEU 4
-  server: 47.87.181.176
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-- name: 🆓sun-🇳🇱 荷兰 | NLD 5
-  server: 95.155.131.160
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
   udp: true
 - name: 前置-02
   server: 202.50.253.69
@@ -3125,65 +2680,15 @@ proxy-groups:
 - name: 前置-机场
   type: select
   proxies:
-  - 🆓无敌前置-前置-17
   - 🆓无敌前置-前置-35
-  - 🆓无敌前置-前置-22
   - 🆓无敌前置-前置-27
   - 🆓无敌前置-前置-32
-  - 🆓无敌前置-前置-12
   - 🆓无敌前置-前置-05
-  - 🆓公益-德国|@ripaojiedian
-  - 🆓公益-🇳🇱NL_1|1.2MB/s
-  - 🆓公益-🇮🇹IT_6|3.2MB/s
-  - 🆓公益-🇩🇪DE_4|3.2MB/s
-  - 🆓公益-NL_speednode_0059
-  - 🆓公益-US_speednode_0179
-  - 🆓公益-RO_speednode_0079
-  - 🆓公益-🇻🇳VN_1|2.0MB/s
-  - 🆓公益-DE_speednode_0004
-  - 🆓公益-DE_speednode_0005
-  - 🆓公益-FR_speednode_0017
-  - 🆓公益-FR_speednode_0019
-  - 🆓公益-NL_speednode_0061
-  - 🆓公益-RO_speednode_0094
-  - 🆓公益-RO_speednode_0076
-  - 🆓公益-RO_speednode_0112
-  - '🆓公益-🇩🇪 德国 | DEU #8'
-  - '🆓公益-🇩🇪 德国 | DEU #12'
-  - '🆓公益-🇺🇸 美国 | USA #11'
+  - 🆓公益-🇯🇵JP_1|1.2MB/s
   - 🆓公益-CA_speednode_0001
-  - 🆓公益-DE_speednode_0007
-  - 🆓公益-DE_speednode_0008
-  - 🆓公益-DK_speednode_0009
-  - 🆓公益-DK_speednode_0010
-  - 🆓公益-FR_speednode_0020
+  - 🆓公益-DE_speednode_0004
   - 🆓公益-GB_speednode_0028
-  - 🆓公益-NL_speednode_0048
-  - 🆓公益-NL_speednode_0049
-  - 🆓公益-NL_speednode_0068
-  - 🆓公益-RO_speednode_0070
-  - 🆓公益-RO_speednode_0071
-  - 🆓公益-RO_speednode_0073
-  - 🆓公益-RO_speednode_0074
-  - 🆓公益-RO_speednode_0075
-  - 🆓公益-RO_speednode_0077
-  - 🆓公益-RO_speednode_0080
-  - 🆓公益-RO_speednode_0083
-  - 🆓公益-RO_speednode_0085
-  - 🆓公益-RO_speednode_0090
-  - 🆓公益-RO_speednode_0092
-  - 🆓公益-RO_speednode_0096
-  - 🆓公益-RO_speednode_0099
-  - 🆓公益-RO_speednode_0103
-  - 🆓公益-RO_speednode_0107
-  - 🆓公益-RO_speednode_0108
-  - 🆓sun-🇭🇰 香港 | HKG 3
-  - 🆓sun-🇳🇱 荷兰 | NLD 8
-  - 🆓sun-🇮🇹 意大利 | ITA
-  - 🆓sun-🇨🇭 瑞士 | CHE
-  - 🆓sun-🇸🇪 瑞典 | SWE
-  - 🆓sun-🇩🇪 德国 | DEU 4
-  - 🆓sun-🇳🇱 荷兰 | NLD 5
+  - 🆓公益-US_speednode_0179
   - 前置-02
   - 前置-05
   - 前置-17
@@ -3193,7 +2698,7 @@ proxy-groups:
   - 前置-10
   - 前置-14
   - 👉第一步·先选前置（挑绿的节点）
-  default: 🆓无敌前置-前置-17
+  default: 🆓无敌前置-前置-35
 - name: 落地-US-ISP
   type: select
   proxies:
